@@ -213,7 +213,7 @@ data audits to pass before proceeding.
 Running 'python main.py' without arguments displays
 the available commands.
 
-## Data Analysis
+# Data Analysis
 
 The full data analysis is available in:
 
@@ -223,7 +223,7 @@ The notebook covers all three research questions, including statistical analysis
 
 The main analysis focuses on the PJM Dominion (DOM) zone from 2020 to 2024.
 
-### Required Input Files
+## Required Input Files
 
 The notebook uses two processed datasets:
 
@@ -232,18 +232,20 @@ The notebook uses two processed datasets:
 
 These datasets combine PJM electricity data, weather information, and data center information. They are prepared by the team's data preparation process and are not included in the GitHub repository.
 
-### How to Run
+## How to Run
 
 1. Complete the data preparation process and obtain the two processed CSV files.
 2. Place both CSV files in the notebook's working directory.
 3. Open `notebooks/Capstone_Project_Data_Analysis.ipynb` in Jupyter Notebook or Google Colab.
 4. Restart the session and run all cells from top to bottom.
 
-The notebook uses results and variables from earlier cells, so the cells must be run in order. If the CSV files are stored in another folder, update the file paths in the first code cell.
+The notebook uses results and variables from earlier cells, so the cells must be run in order.
 
-### Analysis Steps
+If the CSV files are stored in another folder, update the file paths in the first code cell.
 
-#### RQ1: Measuring Electrical Grid Stress
+## Analysis Steps
+
+### RQ1: Measuring Electrical Grid Stress
 
 We create an hourly Grid Stress Index (GSI) using three components:
 
@@ -257,7 +259,7 @@ We then calculate daily GSI values and define high-stress days using the 95th pe
 
 We also test different thresholds and component weights to check how sensitive the results are to our GSI definition.
 
-#### RQ2: Data Center Growth and Grid Stress
+### RQ2: Data Center Growth and Grid Stress
 
 We study the relationship between data center growth, electricity demand, weather, and grid stress.
 
@@ -277,7 +279,7 @@ The analysis includes:
 
 We compare models with and without data center capacity to see whether it provides additional information about grid stress.
 
-#### RQ3: Predicting High-Stress Days
+### RQ3: Predicting High-Stress Days
 
 We predict whether the next day will be a high-stress day.
 
@@ -303,7 +305,7 @@ We compare model performance using:
 - Brier Score
 - Precision-Recall curves
 
-#### Additional Exploratory Analysis
+### Additional Exploratory Analysis
 
 The notebook also includes five additional analyses:
 
@@ -315,7 +317,7 @@ The notebook also includes five additional analyses:
 
 These analyses help us better understand our findings and check the limits of our models.
 
-### Important Notes
+## Important Notes
 
 - The GSI measures relative grid stress, not actual grid failures.
 - Reported data center capacity does not represent actual electricity consumption.

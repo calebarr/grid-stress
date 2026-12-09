@@ -60,11 +60,11 @@ pipeline.
   PJM regional boundaries.
 - Generation outage forecasts do not necessarily
   represent realized generation outages.
-- Statistical association do not establish causation.
+- Statistical associations do not establish causation.
 
 ## Repository Structure
 
-'''text
+```text
 grid-stress/
 |- data/
 |  |-- raw/
@@ -83,7 +83,7 @@ grid-stress/
 |-- main.py
 |-- README.md
 |__ requirements.txt
-'''
+```
 
 ### Directory Responsibilities
 
@@ -107,7 +107,7 @@ grid-stress/
    and datasets from version control.
 
 Raw, intermediate, and processed datasets are stored
-locally or externally and are not committed to Github.
+locally or externally and are not committed to GitHub.
 Storage locations are configured through environment
 variables.
 
@@ -122,44 +122,44 @@ variables.
 
 ### 1. Clone the Repository
 
-''' bash
-git clone https://github.com/grid-stress.git
+``` bash
+git clone https://github.com/calebarr/grid-stress.git
 cd grid-stress
-'''
+```
 
 ### 2. Create a Virtual Environment
 
-'''bash
+```bash
 python3 -m venv .venv
-'''
+```
 
 Activate the environment on macOS or Linux:
 
-'''bash
+```bash
 source .venv/bin/activate
-'''
+```
 
-For Windows Poweshell:
+For Windows PowerShell:
 
-'''powershell
+```powershell
 .venv\Scripts\Activate.ps1
-'''
+```
 
 ### 3. Install Dependencies
 
-'''bash
+```bash
 pip install -r requirements.txt
-'''
+```
 
 ### 4. Configure Environment Variables
 
-Create a local '.env. file using '.env.example'
+Create a local `.env` file using `.env.example`
 as a template.
 
-'''dotenv
+```dotenv
 PJM_API_KEY=your_pjm_api_key_here
 GRID_STRESS_RAW_DIR=/path/to/grid-stress-data/raw/pjm_load
-'''
+```
 
 Replace the placeholder values with your own PJM API
 key and preferred data storage location.
@@ -170,36 +170,36 @@ through GitHub.
 
 ### 5. Verify Installation
 
-'''bash
+```bash
 python main.py --help
-'''
+```
 
 This displays the available pipeline commands without
 downloading or modifying any datasets.
 
-# Running the Pipeline
+## Running the Pipeline
 
 Download historical PJM datasets:
 
-'''bash
+```bash
 python main.py --download
-'''
+```
 
 Audit existing datasets:
 
-'''bash
-python main.py --combine
-'''
+```bash
+python main.py --audit
+```
 
 Audit and combine historical datasets:
 
-'''bash
-python main.py --comhine
-'''
+```bash
+python main.py --combine
+```
 
 The team stores historical PJM datasets in a shared
-University of Michigan Google Drive folder. storage
-paths are configured through the local '.env' file.
+University of Michigan Google Drive folder. Storage
+paths are configured through the local `.env` file.
 
 Team members with access to the existing datasets
 do not need to download them again.
@@ -212,6 +212,7 @@ data audits to pass before proceeding.
 
 Running 'python main.py' without arguments displays
 the available commands.
+
 
 # Data Analysis
 

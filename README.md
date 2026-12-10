@@ -214,6 +214,7 @@ Running 'python main.py' without arguments displays
 the available commands.
 
 
+
 # Data Analysis
 
 The full data analysis is available in:
@@ -329,3 +330,4 @@ These analyses help us better understand our findings and check the limits of ou
 - Historical data center capacity may not have been available at the original prediction time.
 - Prediction performance is evaluated using one test year (2024).
 - The analysis identifies statistical relationships and does not establish causation.
+

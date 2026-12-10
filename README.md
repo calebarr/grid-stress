@@ -84,6 +84,169 @@ grid-stress/
 |-- README.md
 |__ requirements.txt
 ```
+## Datasets
+This section provides a detailed description of the
+datasets used in this study, including their sources,
+temporal and geographic coverage, key variables,
+acquisition methods, research applications, and limitations. 
+
+The study covers January 1, 2020, through December 31, 2024, 
+and combines historical electricity, weather, 
+and data center information to investigate electrical
+grid stress within the PJM Interconnection. 
+
+### 1. Hourly Metered Load
+
+The Hourly Metered Load dataset provides historical 
+electricity demand measurements across the PJM 
+Interconnection. 
+
+- **Source:** PJM Data Miner 2
+- **API Endpoint:** `hrl_load_metered`
+- **Coverage:** January 2020 - December 2024
+- **Frequency:** Hourly
+- **Geographic Coverage:** 21 PJM zones and aggregate RTO
+- **Measurement Unit:** Megawatts (MW)
+- **Format:** JSON and CSV
+
+The data was collected in monthly intervals using our 
+automated Python ingestion pipeline and validated before
+being combined for analysis. 
+
+Electricity demand serves as one of the three components 
+of the Grid Stress Index (GSI) and supports the statistical 
+and predictive analyses. 
+
+### 2. Generation Outages
+
+The Generation Outages dataset provides historical 
+forecasts of generation capacity unavailable due to 
+planned, maintenance, and forced outages within the PJM Interconnection.
+
+- **Source:** PJM Data Miner 2
+- **API Endpoint:** `gen_outages_by_type`
+- **Coverage:** January 2020 - December 2024
+- **Frequency:** Daily forecasts
+- **Geographic Coverage:** PJM regional level
+- **Measurement Unit:** Megawatts (MW)
+- **Format:** JSON and CSV
+
+The data was collected in monthly intervals using our 
+automated Python ingestion pipeline and validated before 
+being combined for analysis.
+
+Forced generation outage forecasts serve as the supply 
+pressure component of the Grid Stress Index (GSI) and
+support the statistical and predictive analyses.
+
+### 3. Real-Time Hourly Locational Marginal Prices
+
+The Real-Time Hourly Locational Marginal Prices (LMP) 
+dataset provides historical electricity prices and 
+their energy, congestion, and loss components across
+the PJM Interconnection. 
+
+- **Source:** PJM Data Miner 2
+- **API Endpoint:** `rt_hrl_lmps`
+- **Coverage:** January 2020 - December 2024
+- **Frequency:** Hourly
+- **Geographic Coverage:** 21 PJM zones and aggregate RTO
+- **Measurement Unit:** Dollars per megawatt-hour ($/MWh)
+- **Format:** JSON and CSV
+
+The data was collected in monthly intervals using our 
+automated Python ingestion pipeline and validated before 
+being combined for analysis.
+
+Absolute real-time congestion prices serve as the 
+transmission pressure component of the Grid Stress
+Index (GSI) and support the statistical and predictive 
+analyses.
+
+### 4. Historical Weather Data
+
+The Historical Weather Data dataset provides historical 
+weather observations used to investigate the relationship
+between weather conditions, electricity demand, and 
+electrical grid stress. 
+
+- **Source:** 
+- **Coverage:** January 2020 - December 2024
+- **Frequency:** 
+- **Geographic Coverage:** 
+- **Key Variables:** 
+- **Format:**
+
+[Brief description of how the data was collected and processed.]
+
+Weather observations are used as explanatory variables 
+in the statistical and predictive analyses to account
+for weather-related variations in electricity demand 
+and grid stress. 
+
+### 5. Data Center Data
+
+The Data Center dataset provides information about 
+data center locations, operational dates, and reported 
+capacity used to investigate the relationship between
+data center growth and electrical grid stress. 
+
+- **Source:** 
+- **Coverage:** January 2020 - December 2024
+- **Frequency:** Annual 
+- **Geographic Coverage:** 
+- **Key Variables:** Facility count, location,
+  operational date, and reported capacity
+- **Measurement Unit:** Megawatts (MW) for capacity
+- **Format:**
+
+[Brief description of how the data was collected, processed, and mapped to PJM zones.]
+
+Data center capacity and facility counts are used
+to evaluate whether data center growth provides 
+additional explanatory and predictive value when
+analyzing electrical grid stress. 
+
+### 6. Integrated Hourly Dataset
+
+The Integrated Hourly Dataset combines PJM electricity
+data, historical weather observations, and data center 
+information into a unified dataset for analysis.
+
+- **Source:** PJM, weather, and data center datasets
+- **Coverage:** January 2020 - December 2024
+- **Frequency:** Hourly
+- **Geographic Coverage:**  21 PJM zones and aggregate RTO
+- **Total Observations:** 964,656
+- **Format:** CSV
+-  **Filename:** `pjm_weather_datacenter_hourly_2020_2024.csv`
+
+[Brief description of how the datasets were cleaned, aligned, merged, and validated.]
+
+The integrated hourly dataset supports the construction 
+of the Grid Stress Index (GSI), exploratory analysis,
+and the investigation of historical grid stress patterns. 
+
+### 7. Integrated Daily Dataset
+
+The Integrated Daily Dataset combines PJM electricity
+data, historical weather observations, and data center 
+information at a daily resolution for analysis.
+
+- **Source:** PJM, weather, and data center datasets
+- **Coverage:** January 2020 - December 2024
+- **Frequency:** Daily
+- **Geographic Coverage:** 21 PJM zones and aggregate RTO
+- **Total Observations:** 40,194
+- **Format:** CSV
+- **Filename:** `pjm_weather_datacenter_daily_2020_2024.csv`
+
+[Brief description of how the datasets were aggregated, aligned , merged, and validated.]
+
+The integrated daily dataset supports the classification 
+of high-stress days, statistical analysis of data center  
+growth and grid stress, and the development of predictive 
+models for identifying future high-stress conditions. 
 
 ### Directory Responsibilities
 

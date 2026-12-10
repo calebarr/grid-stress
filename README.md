@@ -212,3 +212,122 @@ data audits to pass before proceeding.
 
 Running 'python main.py' without arguments displays
 the available commands.
+
+
+
+# Data Analysis
+
+The full data analysis is available in:
+
+`notebooks/Capstone_Project_Data_Analysis.ipynb`
+
+The notebook covers all three research questions, including statistical analysis, prediction models, sensitivity tests, and additional exploratory analysis.
+
+The main analysis focuses on the PJM Dominion (DOM) zone from 2020 to 2024.
+
+## Required Input Files
+
+The notebook uses two processed datasets:
+
+- `pjm_weather_datacenter_daily_2020_2024.csv`
+- `pjm_weather_datacenter_hourly_2020_2024.csv`
+
+These datasets combine PJM electricity data, weather information, and data center information. They are prepared by the team's data preparation process and are not included in the GitHub repository.
+
+## How to Run
+
+1. Complete the data preparation process and obtain the two processed CSV files.
+2. Place both CSV files in the notebook's working directory.
+3. Open `notebooks/Capstone_Project_Data_Analysis.ipynb` in Jupyter Notebook or Google Colab.
+4. Restart the session and run all cells from top to bottom.
+
+The notebook uses results and variables from earlier cells, so the cells must be run in order.
+
+If the CSV files are stored in another folder, update the file paths in the first code cell.
+
+## Analysis Steps
+
+### RQ1: Measuring Electrical Grid Stress
+
+We create an hourly Grid Stress Index (GSI) using three components:
+
+- Electricity demand
+- Forced generation outage forecasts
+- Absolute real-time congestion prices
+
+We normalize each component using 2020–2023 data and give them equal weights. The GSI ranges from 0 to 100.
+
+We then calculate daily GSI values and define high-stress days using the 95th percentile of daily mean GSI from 2020–2023.
+
+We also test different thresholds and component weights to check how sensitive the results are to our GSI definition.
+
+### RQ2: Data Center Growth and Grid Stress
+
+We study the relationship between data center growth, electricity demand, weather, and grid stress.
+
+The analysis includes:
+
+- Historical data center counts and reported capacity growth
+- Historical electricity demand trends
+- Data center capacity and electricity demand comparisons
+- Weather and electricity demand correlations
+- Weather-adjusted electricity demand regression
+- Data center capacity and GSI correlations
+- Multiple linear regression with weather and calendar controls
+- Long-term time trend and multicollinearity checks
+- Regression model comparisons, R-squared, and confidence intervals
+- Alternative data center growth measures
+- Alternative two-component GSI and construct validity checks
+
+We compare models with and without data center capacity to see whether it provides additional information about grid stress.
+
+### RQ3: Predicting High-Stress Days
+
+We predict whether the next day will be a high-stress day.
+
+The models use previous-day grid and weather information, recent GSI values, and calendar features.
+
+We use two machine learning methods:
+
+**Logistic Regression**
+
+- Baseline model: Historical grid, weather, and calendar features
+- Extended model: Baseline features plus prior-year data center capacity
+
+**Random Forest**
+
+- Baseline and extended Random Forest models
+- Used to check whether nonlinear relationships improve prediction
+
+We train the models using 2020–2023 data and test them using 2024 data.
+
+We compare model performance using:
+
+- PR-AUC (Average Precision)
+- Brier Score
+- Precision-Recall curves
+
+### Additional Exploratory Analysis
+
+The notebook also includes five additional analyses:
+
+1. **Data Center Growth Structure:** Compare facility count growth with average facility capacity growth.
+2. **Data Center Capacity and Electricity Demand:** Test whether capacity helps explain electricity demand after controlling for weather and time trends.
+3. **Data Center Capacity and GSI Components:** Examine the relationship between capacity and demand, supply, and transmission pressure separately.
+4. **Predictive Value of Weather:** Compare prediction models with and without weather features.
+5. **Cross-zone Weather and Grid Stress:** Examine weather and grid stress relationships across different PJM zones.
+
+These analyses help us better understand our findings and check the limits of our models.
+
+## Important Notes
+
+- The GSI measures relative grid stress, not actual grid failures.
+- Reported data center capacity does not represent actual electricity consumption.
+- Data center capacity changes annually, while PJM and weather data are daily or hourly.
+- Data center capacity is strongly related to the long-term time trend, making its separate effect difficult to measure.
+- Electricity demand is part of the GSI, so controlling for demand can affect the relationship being studied.
+- The prediction models use previous-day weather observations, not next-day weather forecasts.
+- Historical data center capacity may not have been available at the original prediction time.
+- Prediction performance is evaluated using one test year (2024).
+- The analysis identifies statistical relationships and does not establish causation.
+

@@ -170,14 +170,25 @@ weather observations used to investigate the relationship
 between weather conditions, electricity demand, and 
 electrical grid stress. 
 
-- **Source:** 
+- **Source:** NOAA Global Historical Climatology Network - Daily
+  (GHCN-Daily), through the NCEI Access Data Service
 - **Coverage:** January 2020 - December 2024
-- **Frequency:** 
-- **Geographic Coverage:** 
-- **Key Variables:** 
-- **Format:**
+- **Frequency:** Daily
+- **Geographic Coverage:** One primary airport weather station
+  for each of 20 PJM zones (none for OVEC or the aggregate RTO)
+- **Key Variables:** Daily high and low temperature (°F),
+  precipitation, snowfall, and snow depth (inches)
+- **Format:** CSV
 
-[Brief description of how the data was collected and processed.]
+The data was collected for each station from NOAA's NCEI
+Access Data Service using `src/weather/download.py`, which
+needs no API key, and combined into a single daily table
+(`weather_daily.csv`) by `src/weather/build.py`. Each zone is
+represented by one major airport inside it, and coverage was
+checked for every station and year. The integration step joins
+each zone's primary station to the PJM data by zone and date,
+and derives mean temperature, heating degree days, and cooling
+degree days (base 65 °F) from the daily high and low.
 
 Weather observations are used as explanatory variables 
 in the statistical and predictive analyses to account

@@ -83,7 +83,7 @@ Interconnection.
 - **API Endpoint:** `hrl_load_metered`
 - **Coverage:** January 2020 - December 2024
 - **Frequency:** Hourly
-- **Geographic Coverage:** 21 PJM zones and aggregate RTO
+- **Geographic Coverage:** 21 PJM zones and the aggregate RTO
 - **Measurement Unit:** Megawatts (MW)
 - **Format:** JSON and CSV
 
@@ -128,7 +128,7 @@ the PJM Interconnection.
 - **API Endpoint:** `rt_hrl_lmps`
 - **Coverage:** January 2020 - December 2024
 - **Frequency:** Hourly
-- **Geographic Coverage:** 21 PJM zones and aggregate RTO
+- **Geographic Coverage:** 21 PJM zones and the aggregate RTO
 - **Measurement Unit:** Dollars per megawatt-hour ($/MWh)
 - **Format:** JSON and CSV
 
@@ -180,16 +180,20 @@ data center locations, operational dates, and reported
 capacity used to investigate the relationship between
 data center growth and electrical grid stress. 
 
-- **Source:** 
+- **Source:** Cleanview
 - **Coverage:** January 2020 - December 2024
-- **Frequency:** Annual 
-- **Geographic Coverage:** 
+- **Frequency:** Annual (processed data)
+- **Geographic Coverage:** Virginia
 - **Key Variables:** Facility count, location,
-  operational date, and reported capacity
+  operating years, and reported capacity
 - **Measurement Unit:** Megawatts (MW) for capacity
-- **Format:**
+- **Format:** CSV
+- **Filename:** `cleanview-sample-virginia-data-centers.csv`
 
-[Brief description of how the data was collected, processed, and mapped to PJM zones.]
+Facility-level records were cleaned and mapped to PJM
+zones using utility information. Historical annual
+data center capacity was reconstructed using reported 
+operating years and facility capacities.
 
 Data center capacity and facility counts are used
 to evaluate whether data center growth provides 
@@ -205,12 +209,20 @@ information into a unified dataset for analysis.
 - **Source:** PJM, weather, and data center datasets
 - **Coverage:** January 2020 - December 2024
 - **Frequency:** Hourly
-- **Geographic Coverage:**  21 PJM zones and aggregate RTO
+- **Geographic Coverage:** 21 PJM zones and the aggregate RTO
 - **Total Observations:** 964,656
 - **Format:** CSV
--  **Filename:** `pjm_weather_datacenter_hourly_2020_2024.csv`
+- **Filename:** `pjm_weather_datacenter_hourly_2020_2024.csv`
 
-[Brief description of how the datasets were cleaned, aligned, merged, and validated.]
+PJM electricity datasets were standardized and merged 
+using geographic identifiers and timestamps. Daily
+weather observations were matched using zone and 
+calendar date, while annual data center capacity 
+was integrated using zone and year.
+
+The resulting dataset was validated for missing data,
+duplicate records, and consistency across the integrated
+variables. 
 
 The integrated hourly dataset supports the construction 
 of the Grid Stress Index (GSI), exploratory analysis,
@@ -225,12 +237,20 @@ information at a daily resolution for analysis.
 - **Source:** PJM, weather, and data center datasets
 - **Coverage:** January 2020 - December 2024
 - **Frequency:** Daily
-- **Geographic Coverage:** 21 PJM zones and aggregate RTO
+- **Geographic Coverage:** 21 PJM zones and the aggregate RTO
 - **Total Observations:** 40,194
 - **Format:** CSV
 - **Filename:** `pjm_weather_datacenter_daily_2020_2024.csv`
 
-[Brief description of how the datasets were aggregated, aligned , merged, and validated.]
+PJM electricity data was aggregated into daily 
+observations for each zone. Historical weather
+observations were merged using zone and calendar
+date, while annual data center capacity was 
+integrated using zone and year.
+
+The resulting dataset was validated for missing data,
+duplicate records, and consistency with the 
+integrated hourly dataset.
 
 The integrated daily dataset supports the classification 
 of high-stress days, statistical analysis of data center  

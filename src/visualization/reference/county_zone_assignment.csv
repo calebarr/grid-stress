@@ -1,0 +1,607 @@
+STUSPS,NAME,GEOID,region,zone,decided_by,sq_km
+MD,Allegany,24001,PJM_AP,AP,EPA draws this zone on its own,1112.0
+MD,Carroll,24013,PJM_AP,AP,EPA draws this zone on its own,5.0
+MD,Frederick,24021,PJM_AP,AP,EPA draws this zone on its own,1722.0
+MD,Garrett,24023,PJM_AP,AP,EPA draws this zone on its own,1705.0
+MD,Washington,24043,PJM_AP,AP,EPA draws this zone on its own,1212.0
+PA,Allegheny,42003,PJM_AP,DUQ,Duquesne Light covers 67% of it,1925.0
+PA,Armstrong,42005,PJM_AP,AP,EPA draws this zone on its own,1.0
+PA,Bedford,42009,PJM_AP,AP,EPA draws this zone on its own,2631.0
+PA,Blair,42013,PJM_AP,AP,EPA draws this zone on its own,1.0
+PA,Butler,42019,PJM_AP,AP,EPA draws this zone on its own,2057.0
+PA,Cameron,42023,PJM_AP,AP,EPA draws this zone on its own,1030.0
+PA,Centre,42027,PJM_AP,AP,EPA draws this zone on its own,2867.0
+PA,Clearfield,42033,PJM_AP,AP,EPA draws this zone on its own,7.0
+PA,Clinton,42035,PJM_AP,AP,EPA draws this zone on its own,8.0
+PA,Cumberland,42041,PJM_AP,AP,EPA draws this zone on its own,2.0
+PA,Elk,42047,PJM_AP,AP,EPA draws this zone on its own,1.0
+PA,Fayette,42051,PJM_AP,AP,EPA draws this zone on its own,2062.0
+PA,Franklin,42055,PJM_AP,AP,EPA draws this zone on its own,1997.0
+PA,Fulton,42057,PJM_AP,AP,EPA draws this zone on its own,1134.0
+PA,Greene,42059,PJM_AP,AP,EPA draws this zone on its own,1496.0
+PA,Huntingdon,42061,PJM_AP,AP,EPA draws this zone on its own,1.0
+PA,McKean,42083,PJM_AP,AP,EPA draws this zone on its own,2547.0
+PA,Perry,42099,PJM_AP,AP,EPA draws this zone on its own,1.0
+PA,Potter,42105,PJM_AP,AP,EPA draws this zone on its own,2801.0
+PA,Somerset,42111,PJM_AP,AP,EPA draws this zone on its own,4.0
+PA,Washington,42125,PJM_AP,AP,EPA draws this zone on its own,2228.0
+PA,Westmoreland,42129,PJM_AP,AP,EPA draws this zone on its own,6.0
+VA,Augusta,51015,PJM_AP,AP,EPA draws this zone on its own,3.0
+VA,Clarke,51043,PJM_AP,AP,EPA draws this zone on its own,460.0
+VA,Culpeper,51047,PJM_AP,AP,EPA draws this zone on its own,7.0
+VA,Fauquier,51061,PJM_AP,AP,EPA draws this zone on its own,4.0
+VA,Frederick,51069,PJM_AP,AP,EPA draws this zone on its own,1076.0
+VA,Greene,51079,PJM_AP,AP,EPA draws this zone on its own,402.0
+VA,Highland,51091,PJM_AP,AP,EPA draws this zone on its own,1074.0
+VA,Loudoun,51107,PJM_AP,AP,EPA draws this zone on its own,1.0
+VA,Louisa,51109,PJM_AP,AP,EPA draws this zone on its own,1.0
+VA,Madison,51113,PJM_AP,AP,EPA draws this zone on its own,832.0
+VA,Orange,51137,PJM_AP,AP,EPA draws this zone on its own,880.0
+VA,Page,51139,PJM_AP,AP,EPA draws this zone on its own,808.0
+VA,Rappahannock,51157,PJM_AP,AP,EPA draws this zone on its own,688.0
+VA,Rockingham,51165,PJM_AP,AP,EPA draws this zone on its own,6.0
+VA,Shenandoah,51171,PJM_AP,AP,EPA draws this zone on its own,1324.0
+VA,Spotsylvania,51177,PJM_AP,AP,EPA draws this zone on its own,3.0
+VA,Warren,51187,PJM_AP,AP,EPA draws this zone on its own,567.0
+VA,Winchester,51840,PJM_AP,AP,EPA draws this zone on its own,24.0
+WV,Barbour,54001,PJM_AP,AP,EPA draws this zone on its own,889.0
+WV,Berkeley,54003,PJM_AP,AP,EPA draws this zone on its own,832.0
+WV,Braxton,54007,PJM_AP,AP,EPA draws this zone on its own,1337.0
+WV,Brooke,54009,PJM_AP,AP,EPA draws this zone on its own,238.0
+WV,Calhoun,54013,PJM_AP,AP,EPA draws this zone on its own,723.0
+WV,Doddridge,54017,PJM_AP,AP,EPA draws this zone on its own,833.0
+WV,Fayette,54019,PJM_AP,AP,EPA draws this zone on its own,2.0
+WV,Gilmer,54021,PJM_AP,AP,EPA draws this zone on its own,879.0
+WV,Grant,54023,PJM_AP,AP,EPA draws this zone on its own,1246.0
+WV,Greenbrier,54025,PJM_AP,AP,EPA draws this zone on its own,2648.0
+WV,Hampshire,54027,PJM_AP,AP,EPA draws this zone on its own,1673.0
+WV,Hancock,54029,PJM_AP,AP,EPA draws this zone on its own,228.0
+WV,Hardy,54031,PJM_AP,AP,EPA draws this zone on its own,1513.0
+WV,Harrison,54033,PJM_AP,AP,EPA draws this zone on its own,1077.0
+WV,Jackson,54035,PJM_AP,AP,EPA draws this zone on its own,2.0
+WV,Jefferson,54037,PJM_AP,AP,EPA draws this zone on its own,549.0
+WV,Lewis,54041,PJM_AP,AP,EPA draws this zone on its own,1006.0
+WV,Marion,54049,PJM_AP,AP,EPA draws this zone on its own,804.0
+WV,Mineral,54057,PJM_AP,AP,EPA draws this zone on its own,847.0
+WV,Monongalia,54061,PJM_AP,AP,EPA draws this zone on its own,945.0
+WV,Monroe,54063,PJM_AP,AP,EPA draws this zone on its own,2.0
+WV,Morgan,54065,PJM_AP,AP,EPA draws this zone on its own,593.0
+WV,Nicholas,54067,PJM_AP,AP,EPA draws this zone on its own,2.0
+WV,Ohio,54069,PJM_AP,AP,EPA draws this zone on its own,2.0
+WV,Pendleton,54071,PJM_AP,AP,EPA draws this zone on its own,1804.0
+WV,Pleasants,54073,PJM_AP,AP,EPA draws this zone on its own,347.0
+WV,Pocahontas,54075,PJM_AP,AP,EPA draws this zone on its own,2439.0
+WV,Preston,54077,PJM_AP,AP,EPA draws this zone on its own,1688.0
+WV,Randolph,54083,PJM_AP,AP,EPA draws this zone on its own,2696.0
+WV,Ritchie,54085,PJM_AP,AP,EPA draws this zone on its own,1176.0
+WV,Roane,54087,PJM_AP,AP,EPA draws this zone on its own,5.0
+WV,Taylor,54091,PJM_AP,AP,EPA draws this zone on its own,455.0
+WV,Tucker,54093,PJM_AP,AP,EPA draws this zone on its own,1092.0
+WV,Tyler,54095,PJM_AP,AP,EPA draws this zone on its own,677.0
+WV,Upshur,54097,PJM_AP,AP,EPA draws this zone on its own,915.0
+WV,Webster,54101,PJM_AP,AP,EPA draws this zone on its own,1441.0
+WV,Wetzel,54103,PJM_AP,AP,EPA draws this zone on its own,937.0
+WV,Wirt,54105,PJM_AP,AP,EPA draws this zone on its own,605.0
+WV,Wood,54107,PJM_AP,AP,EPA draws this zone on its own,3.0
+OH,Ashland,39005,PJM_ATSI,ATSI,EPA draws this zone on its own,1104.0
+OH,Ashtabula,39007,PJM_ATSI,ATSI,EPA draws this zone on its own,1836.0
+OH,Belmont,39013,PJM_ATSI,ATSI,EPA draws this zone on its own,1400.0
+OH,Carroll,39019,PJM_ATSI,ATSI,EPA draws this zone on its own,1031.0
+OH,Champaign,39021,PJM_ATSI,ATSI,EPA draws this zone on its own,1113.0
+OH,Clark,39023,PJM_ATSI,ATSI,EPA draws this zone on its own,1040.0
+OH,Columbiana,39029,PJM_ATSI,ATSI,EPA draws this zone on its own,1385.0
+OH,Crawford,39033,PJM_ATSI,ATSI,EPA draws this zone on its own,1042.0
+OH,Cuyahoga,39035,PJM_ATSI,ATSI,EPA draws this zone on its own,1188.0
+OH,Defiance,39039,PJM_ATSI,ATSI,EPA draws this zone on its own,1072.0
+OH,Delaware,39041,PJM_ATSI,ATSI,EPA draws this zone on its own,1.0
+OH,Erie,39043,PJM_ATSI,ATSI,EPA draws this zone on its own,660.0
+OH,Fayette,39047,PJM_ATSI,ATSI,EPA draws this zone on its own,1054.0
+OH,Franklin,39049,PJM_ATSI,ATSI,EPA draws this zone on its own,2.0
+OH,Fulton,39051,PJM_ATSI,ATSI,EPA draws this zone on its own,1054.0
+OH,Geauga,39055,PJM_ATSI,ATSI,EPA draws this zone on its own,1058.0
+OH,Harrison,39067,PJM_ATSI,ATSI,EPA draws this zone on its own,1.0
+OH,Henry,39069,PJM_ATSI,ATSI,EPA draws this zone on its own,1087.0
+OH,Holmes,39075,PJM_ATSI,ATSI,EPA draws this zone on its own,1097.0
+OH,Huron,39077,PJM_ATSI,ATSI,EPA draws this zone on its own,1284.0
+OH,Jefferson,39081,PJM_ATSI,ATSI,EPA draws this zone on its own,1064.0
+OH,Lake,39085,PJM_ATSI,ATSI,EPA draws this zone on its own,598.0
+OH,Lorain,39093,PJM_ATSI,ATSI,EPA draws this zone on its own,1280.0
+OH,Lucas,39095,PJM_ATSI,ATSI,EPA draws this zone on its own,893.0
+OH,Madison,39097,PJM_ATSI,ATSI,EPA draws this zone on its own,1209.0
+OH,Mahoning,39099,PJM_ATSI,ATSI,EPA draws this zone on its own,1101.0
+OH,Marion,39101,PJM_ATSI,ATSI,EPA draws this zone on its own,1047.0
+OH,Medina,39103,PJM_ATSI,ATSI,EPA draws this zone on its own,1096.0
+OH,Morrow,39117,PJM_ATSI,ATSI,EPA draws this zone on its own,1054.0
+OH,Ottawa,39123,PJM_ATSI,ATSI,EPA draws this zone on its own,681.0
+OH,Portage,39133,PJM_ATSI,ATSI,EPA draws this zone on its own,1306.0
+OH,Richland,39139,PJM_ATSI,ATSI,EPA draws this zone on its own,2.0
+OH,Sandusky,39143,PJM_ATSI,ATSI,EPA draws this zone on its own,1068.0
+OH,Seneca,39147,PJM_ATSI,ATSI,EPA draws this zone on its own,1431.0
+OH,Stark,39151,PJM_ATSI,ATSI,EPA draws this zone on its own,1505.0
+OH,Summit,39153,PJM_ATSI,ATSI,EPA draws this zone on its own,1088.0
+OH,Trumbull,39155,PJM_ATSI,ATSI,EPA draws this zone on its own,1647.0
+OH,Tuscarawas,39157,PJM_ATSI,ATSI,EPA draws this zone on its own,2.0
+OH,Union,39159,PJM_ATSI,ATSI,EPA draws this zone on its own,1131.0
+OH,Wayne,39169,PJM_ATSI,ATSI,EPA draws this zone on its own,1441.0
+OH,Williams,39171,PJM_ATSI,ATSI,EPA draws this zone on its own,1097.0
+OH,Wood,39173,PJM_ATSI,ATSI,EPA draws this zone on its own,1607.0
+PA,Allegheny,42003,PJM_ATSI,DUQ,Duquesne Light covers 99% of it,2.0
+PA,Beaver,42007,PJM_ATSI,DUQ,Duquesne Light covers 68% of it,1148.0
+PA,Butler,42019,PJM_ATSI,ATSI,EPA draws this zone on its own,3.0
+PA,Crawford,42039,PJM_ATSI,ATSI,EPA draws this zone on its own,2683.0
+PA,Erie,42049,PJM_ATSI,ATSI,EPA draws this zone on its own,2.0
+PA,Lawrence,42073,PJM_ATSI,ATSI,EPA draws this zone on its own,937.0
+PA,Mercer,42085,PJM_ATSI,ATSI,EPA draws this zone on its own,1768.0
+PA,Venango,42121,PJM_ATSI,ATSI,EPA draws this zone on its own,2.0
+IL,Boone,17007,PJM_COMD,CE,EPA draws this zone on its own,731.0
+IL,Bureau,17011,PJM_COMD,CE,EPA draws this zone on its own,2263.0
+IL,Carroll,17015,PJM_COMD,CE,EPA draws this zone on its own,1211.0
+IL,Cook,17031,PJM_COMD,CE,EPA draws this zone on its own,2477.0
+IL,DeKalb,17037,PJM_COMD,CE,EPA draws this zone on its own,1643.0
+IL,DuPage,17043,PJM_COMD,CE,EPA draws this zone on its own,871.0
+IL,Grundy,17063,PJM_COMD,CE,EPA draws this zone on its own,1116.0
+IL,Henry,17073,PJM_COMD,CE,EPA draws this zone on its own,2137.0
+IL,Iroquois,17075,PJM_COMD,CE,EPA draws this zone on its own,1.0
+IL,Jo Daviess,17085,PJM_COMD,CE,EPA draws this zone on its own,1601.0
+IL,Kane,17089,PJM_COMD,CE,EPA draws this zone on its own,1358.0
+IL,Kankakee,17091,PJM_COMD,CE,EPA draws this zone on its own,1763.0
+IL,Kendall,17093,PJM_COMD,CE,EPA draws this zone on its own,834.0
+IL,Knox,17095,PJM_COMD,CE,EPA draws this zone on its own,1.0
+IL,LaSalle,17099,PJM_COMD,CE,EPA draws this zone on its own,2973.0
+IL,Lake,17097,PJM_COMD,CE,EPA draws this zone on its own,1216.0
+IL,Lee,17103,PJM_COMD,CE,EPA draws this zone on its own,1887.0
+IL,Livingston,17105,PJM_COMD,CE,EPA draws this zone on its own,2711.0
+IL,Marshall,17123,PJM_COMD,CE,EPA draws this zone on its own,1031.0
+IL,McHenry,17111,PJM_COMD,CE,EPA draws this zone on its own,1583.0
+IL,McLean,17113,PJM_COMD,CE,EPA draws this zone on its own,3069.0
+IL,Mercer,17131,PJM_COMD,CE,EPA draws this zone on its own,1472.0
+IL,Ogle,17141,PJM_COMD,CE,EPA draws this zone on its own,1978.0
+IL,Peoria,17143,PJM_COMD,CE,EPA draws this zone on its own,2.0
+IL,Putnam,17155,PJM_COMD,CE,EPA draws this zone on its own,446.0
+IL,Rock Island,17161,PJM_COMD,CE,EPA draws this zone on its own,1168.0
+IL,Stark,17175,PJM_COMD,CE,EPA draws this zone on its own,747.0
+IL,Stephenson,17177,PJM_COMD,CE,EPA draws this zone on its own,1462.0
+IL,Tazewell,17179,PJM_COMD,CE,EPA draws this zone on its own,1703.0
+IL,Whiteside,17195,PJM_COMD,CE,EPA draws this zone on its own,1803.0
+IL,Will,17197,PJM_COMD,CE,EPA draws this zone on its own,2200.0
+IL,Winnebago,17201,PJM_COMD,CE,EPA draws this zone on its own,1344.0
+IL,Woodford,17203,PJM_COMD,CE,EPA draws this zone on its own,1405.0
+WI,Kenosha,55059,PJM_COMD,CE,EPA draws this zone on its own,2.0
+MD,Montgomery,24031,PJM_Dom,DOM,EPA draws this zone on its own,1.0
+NC,Beaufort,37013,PJM_Dom,DOM,EPA draws this zone on its own,13.0
+NC,Bertie,37015,PJM_Dom,DOM,EPA draws this zone on its own,1834.0
+NC,Camden,37029,PJM_Dom,DOM,EPA draws this zone on its own,622.0
+NC,Chowan,37041,PJM_Dom,DOM,EPA draws this zone on its own,447.0
+NC,Currituck,37053,PJM_Dom,DOM,EPA draws this zone on its own,667.0
+NC,Dare,37055,PJM_Dom,DOM,EPA draws this zone on its own,971.0
+NC,Edgecombe,37065,PJM_Dom,DOM,EPA draws this zone on its own,3.0
+NC,Gates,37073,PJM_Dom,DOM,EPA draws this zone on its own,891.0
+NC,Halifax,37083,PJM_Dom,DOM,EPA draws this zone on its own,1884.0
+NC,Hertford,37091,PJM_Dom,DOM,EPA draws this zone on its own,923.0
+NC,Hyde,37095,PJM_Dom,DOM,EPA draws this zone on its own,2.0
+NC,Martin,37117,PJM_Dom,DOM,EPA draws this zone on its own,1184.0
+NC,Nash,37127,PJM_Dom,DOM,EPA draws this zone on its own,5.0
+NC,Northampton,37131,PJM_Dom,DOM,EPA draws this zone on its own,1424.0
+NC,Pasquotank,37139,PJM_Dom,DOM,EPA draws this zone on its own,591.0
+NC,Perquimans,37143,PJM_Dom,DOM,EPA draws this zone on its own,638.0
+NC,Tyrrell,37177,PJM_Dom,DOM,EPA draws this zone on its own,1015.0
+NC,Warren,37185,PJM_Dom,DOM,EPA draws this zone on its own,3.0
+NC,Washington,37187,PJM_Dom,DOM,EPA draws this zone on its own,968.0
+VA,Albemarle,51003,PJM_Dom,DOM,EPA draws this zone on its own,1880.0
+VA,Alexandria,51510,PJM_Dom,DOM,EPA draws this zone on its own,39.0
+VA,Alleghany,51005,PJM_Dom,DOM,EPA draws this zone on its own,1159.0
+VA,Amelia,51007,PJM_Dom,DOM,EPA draws this zone on its own,932.0
+VA,Amherst,51009,PJM_Dom,DOM,EPA draws this zone on its own,1236.0
+VA,Appomattox,51011,PJM_Dom,DOM,EPA draws this zone on its own,869.0
+VA,Arlington,51013,PJM_Dom,DOM,EPA draws this zone on its own,67.0
+VA,Augusta,51015,PJM_Dom,DOM,EPA draws this zone on its own,2513.0
+VA,Bath,51017,PJM_Dom,DOM,EPA draws this zone on its own,1384.0
+VA,Bedford,51019,PJM_Dom,DOM,EPA draws this zone on its own,5.0
+VA,Botetourt,51023,PJM_Dom,DOM,EPA draws this zone on its own,2.0
+VA,Brunswick,51025,PJM_Dom,DOM,EPA draws this zone on its own,1473.0
+VA,Buckingham,51029,PJM_Dom,DOM,EPA draws this zone on its own,1509.0
+VA,Buena Vista,51530,PJM_Dom,DOM,EPA draws this zone on its own,16.0
+VA,Campbell,51031,PJM_Dom,DOM,EPA draws this zone on its own,6.0
+VA,Caroline,51033,PJM_Dom,DOM,EPA draws this zone on its own,1391.0
+VA,Charles City,51036,PJM_Dom,DOM,EPA draws this zone on its own,485.0
+VA,Charlotte,51037,PJM_Dom,DOM,EPA draws this zone on its own,1236.0
+VA,Charlottesville,51540,PJM_Dom,DOM,EPA draws this zone on its own,27.0
+VA,Chesapeake,51550,PJM_Dom,DOM,EPA draws this zone on its own,908.0
+VA,Chesterfield,51041,PJM_Dom,DOM,EPA draws this zone on its own,1130.0
+VA,Colonial Heights,51570,PJM_Dom,DOM,EPA draws this zone on its own,20.0
+VA,Covington,51580,PJM_Dom,DOM,EPA draws this zone on its own,17.0
+VA,Craig,51045,PJM_Dom,DOM,EPA draws this zone on its own,1.0
+VA,Culpeper,51047,PJM_Dom,DOM,EPA draws this zone on its own,988.0
+VA,Cumberland,51049,PJM_Dom,DOM,EPA draws this zone on its own,779.0
+VA,Danville,51590,PJM_Dom,DOM,EPA draws this zone on its own,113.0
+VA,Dinwiddie,51053,PJM_Dom,DOM,EPA draws this zone on its own,1313.0
+VA,Emporia,51595,PJM_Dom,DOM,EPA draws this zone on its own,19.0
+VA,Essex,51057,PJM_Dom,DOM,EPA draws this zone on its own,673.0
+VA,Fairfax,51600,PJM_Dom,DOM,EPA draws this zone on its own,16.0
+VA,Fairfax,51059,PJM_Dom,DOM,EPA draws this zone on its own,1028.0
+VA,Falls Church,51610,PJM_Dom,DOM,EPA draws this zone on its own,5.0
+VA,Fauquier,51061,PJM_Dom,DOM,EPA draws this zone on its own,1683.0
+VA,Fluvanna,51065,PJM_Dom,DOM,EPA draws this zone on its own,755.0
+VA,Franklin,51620,PJM_Dom,DOM,EPA draws this zone on its own,2.0
+VA,Fredericksburg,51630,PJM_Dom,DOM,EPA draws this zone on its own,27.0
+VA,Gloucester,51073,PJM_Dom,DOM,EPA draws this zone on its own,573.0
+VA,Goochland,51075,PJM_Dom,DOM,EPA draws this zone on its own,757.0
+VA,Greene,51079,PJM_Dom,DOM,EPA draws this zone on its own,1.0
+VA,Greensville,51081,PJM_Dom,DOM,EPA draws this zone on its own,770.0
+VA,Halifax,51083,PJM_Dom,DOM,EPA draws this zone on its own,2148.0
+VA,Hampton,51650,PJM_Dom,DOM,EPA draws this zone on its own,137.0
+VA,Hanover,51085,PJM_Dom,DOM,EPA draws this zone on its own,1220.0
+VA,Harrisonburg,51660,PJM_Dom,DOM,EPA draws this zone on its own,45.0
+VA,Henrico,51087,PJM_Dom,DOM,EPA draws this zone on its own,634.0
+VA,Highland,51091,PJM_Dom,DOM,EPA draws this zone on its own,2.0
+VA,Hopewell,51670,PJM_Dom,DOM,EPA draws this zone on its own,26.0
+VA,Isle of Wight,51093,PJM_Dom,DOM,EPA draws this zone on its own,832.0
+VA,James City,51095,PJM_Dom,DOM,EPA draws this zone on its own,383.0
+VA,King George,51099,PJM_Dom,DOM,EPA draws this zone on its own,478.0
+VA,King William,51101,PJM_Dom,DOM,EPA draws this zone on its own,740.0
+VA,King and Queen,51097,PJM_Dom,DOM,EPA draws this zone on its own,832.0
+VA,Lancaster,51103,PJM_Dom,DOM,EPA draws this zone on its own,345.0
+VA,Lexington,51678,PJM_Dom,DOM,EPA draws this zone on its own,6.0
+VA,Loudoun,51107,PJM_Dom,DOM,EPA draws this zone on its own,1348.0
+VA,Louisa,51109,PJM_Dom,DOM,EPA draws this zone on its own,1314.0
+VA,Lunenburg,51111,PJM_Dom,DOM,EPA draws this zone on its own,1119.0
+VA,Manassas,51683,PJM_Dom,DOM,EPA draws this zone on its own,29.0
+VA,Manassas Park,51685,PJM_Dom,DOM,EPA draws this zone on its own,8.0
+VA,Mathews,51115,PJM_Dom,DOM,EPA draws this zone on its own,223.0
+VA,Mecklenburg,51117,PJM_Dom,DOM,EPA draws this zone on its own,1759.0
+VA,Middlesex,51119,PJM_Dom,DOM,EPA draws this zone on its own,345.0
+VA,Nelson,51125,PJM_Dom,DOM,EPA draws this zone on its own,1232.0
+VA,New Kent,51127,PJM_Dom,DOM,EPA draws this zone on its own,574.0
+VA,Newport News,51700,PJM_Dom,DOM,EPA draws this zone on its own,180.0
+VA,Norfolk,51710,PJM_Dom,DOM,EPA draws this zone on its own,150.0
+VA,Northumberland,51133,PJM_Dom,DOM,EPA draws this zone on its own,512.0
+VA,Nottoway,51135,PJM_Dom,DOM,EPA draws this zone on its own,821.0
+VA,Orange,51137,PJM_Dom,DOM,EPA draws this zone on its own,9.0
+VA,Page,51139,PJM_Dom,DOM,EPA draws this zone on its own,2.0
+VA,Petersburg,51730,PJM_Dom,DOM,EPA draws this zone on its own,60.0
+VA,Pittsylvania,51143,PJM_Dom,DOM,EPA draws this zone on its own,2528.0
+VA,Poquoson,51735,PJM_Dom,DOM,EPA draws this zone on its own,40.0
+VA,Portsmouth,51740,PJM_Dom,DOM,EPA draws this zone on its own,95.0
+VA,Powhatan,51145,PJM_Dom,DOM,EPA draws this zone on its own,674.0
+VA,Prince Edward,51147,PJM_Dom,DOM,EPA draws this zone on its own,914.0
+VA,Prince George,51149,PJM_Dom,DOM,EPA draws this zone on its own,692.0
+VA,Prince William,51153,PJM_Dom,DOM,EPA draws this zone on its own,878.0
+VA,Rappahannock,51157,PJM_Dom,DOM,EPA draws this zone on its own,3.0
+VA,Richmond,51760,PJM_Dom,DOM,EPA draws this zone on its own,162.0
+VA,Richmond,51159,PJM_Dom,DOM,EPA draws this zone on its own,501.0
+VA,Rockbridge,51163,PJM_Dom,DOM,EPA draws this zone on its own,1553.0
+VA,Rockingham,51165,PJM_Dom,DOM,EPA draws this zone on its own,2206.0
+VA,Southampton,51175,PJM_Dom,DOM,EPA draws this zone on its own,1555.0
+VA,Spotsylvania,51177,PJM_Dom,DOM,EPA draws this zone on its own,1069.0
+VA,Stafford,51179,PJM_Dom,DOM,EPA draws this zone on its own,710.0
+VA,Staunton,51790,PJM_Dom,DOM,EPA draws this zone on its own,51.0
+VA,Suffolk,51800,PJM_Dom,DOM,EPA draws this zone on its own,1062.0
+VA,Surry,51181,PJM_Dom,DOM,EPA draws this zone on its own,728.0
+VA,Sussex,51183,PJM_Dom,DOM,EPA draws this zone on its own,1278.0
+VA,Virginia Beach,51810,PJM_Dom,DOM,EPA draws this zone on its own,678.0
+VA,Warren,51187,PJM_Dom,DOM,EPA draws this zone on its own,1.0
+VA,Waynesboro,51820,PJM_Dom,DOM,EPA draws this zone on its own,40.0
+VA,Westmoreland,51193,PJM_Dom,DOM,EPA draws this zone on its own,599.0
+VA,Williamsburg,51830,PJM_Dom,DOM,EPA draws this zone on its own,23.0
+VA,York,51199,PJM_Dom,DOM,EPA draws this zone on its own,279.0
+DE,Kent,10001,PJM_EMAC,DPL,DPL utilities cover 100% of it,1550.0
+DE,New Castle,10003,PJM_EMAC,DPL,DPL utilities cover 100% of it,1123.0
+DE,Sussex,10005,PJM_EMAC,DPL,DPL utilities cover 100% of it,2444.0
+MD,Baltimore,24005,PJM_EMAC,DPL,no listed utility covers it; most of its neighbours are DPL,3.0
+MD,Caroline,24011,PJM_EMAC,DPL,DPL utilities cover 100% of it,844.0
+MD,Cecil,24015,PJM_EMAC,DPL,DPL utilities cover 100% of it,926.0
+MD,Dorchester,24019,PJM_EMAC,DPL,DPL utilities cover 100% of it,1479.0
+MD,Harford,24025,PJM_EMAC,DPL,DPL utilities cover 19% of it,1148.0
+MD,Kent,24029,PJM_EMAC,DPL,DPL utilities cover 100% of it,730.0
+MD,Queen Anne's,24035,PJM_EMAC,DPL,DPL utilities cover 100% of it,965.0
+MD,Somerset,24039,PJM_EMAC,DPL,DPL utilities cover 100% of it,852.0
+MD,Talbot,24041,PJM_EMAC,DPL,DPL utilities cover 100% of it,696.0
+MD,Wicomico,24045,PJM_EMAC,DPL,DPL utilities cover 100% of it,986.0
+MD,Worcester,24047,PJM_EMAC,DPL,DPL utilities cover 100% of it,1253.0
+NJ,Atlantic,34001,PJM_EMAC,AE,AE utilities cover 100% of it,1464.0
+NJ,Bergen,34003,PJM_EMAC,PS,PS utilities cover 60% of it; RECO covers 33%,619.0
+NJ,Burlington,34005,PJM_EMAC,AE,AE utilities cover 46% of it; PS covers 32%,2119.0
+NJ,Camden,34007,PJM_EMAC,AE,AE utilities cover 58% of it; PS covers 42%,588.0
+NJ,Cape May,34009,PJM_EMAC,AE,AE utilities cover 100% of it,668.0
+NJ,Cumberland,34011,PJM_EMAC,AE,AE utilities cover 100% of it,1300.0
+NJ,Essex,34013,PJM_EMAC,PS,PS utilities cover 91% of it; JC covers 10%,332.0
+NJ,Gloucester,34015,PJM_EMAC,AE,AE utilities cover 87% of it; PS covers 13%,849.0
+NJ,Hudson,34017,PJM_EMAC,PS,PS utilities cover 100% of it,123.0
+NJ,Hunterdon,34019,PJM_EMAC,JC,JC utilities cover 100% of it,1132.0
+NJ,Mercer,34021,PJM_EMAC,PS,PS utilities cover 86% of it; JC covers 14%,592.0
+NJ,Middlesex,34023,PJM_EMAC,PS,PS utilities cover 66% of it; JC covers 34%,815.0
+NJ,Monmouth,34025,PJM_EMAC,JC,JC utilities cover 98% of it,1235.0
+NJ,Morris,34027,PJM_EMAC,JC,JC utilities cover 100% of it,1246.0
+NJ,Ocean,34029,PJM_EMAC,JC,JC utilities cover 74% of it; AE covers 25%,1661.0
+NJ,Passaic,34031,PJM_EMAC,RECO,RECO utilities cover 44% of it; PS covers 30%,514.0
+NJ,Salem,34033,PJM_EMAC,AE,AE utilities cover 100% of it,902.0
+NJ,Somerset,34035,PJM_EMAC,PS,PS utilities cover 53% of it; JC covers 47%,792.0
+NJ,Sussex,34037,PJM_EMAC,JC,JC utilities cover 100% of it,1386.0
+NJ,Union,34039,PJM_EMAC,PS,PS utilities cover 79% of it; JC covers 21%,269.0
+NJ,Warren,34041,PJM_EMAC,JC,JC utilities cover 100% of it,936.0
+PA,Adams,42001,PJM_EMAC,PE,no listed utility covers it; most of its neighbours are PE,3.0
+PA,Berks,42011,PJM_EMAC,PE,PE utilities cover 8% of it,1.0
+PA,Bucks,42017,PJM_EMAC,PE,PE utilities cover 64% of it,1611.0
+PA,Chester,42029,PJM_EMAC,PE,PE utilities cover 91% of it,1965.0
+PA,Cumberland,42041,PJM_EMAC,PE,no listed utility covers it; most of its neighbours are PE,2.0
+PA,Delaware,42045,PJM_EMAC,PE,PE utilities cover 100% of it,477.0
+PA,Lancaster,42071,PJM_EMAC,PE,no listed utility covers it; most of its neighbours are PE,2548.0
+PA,Montgomery,42091,PJM_EMAC,PE,PE utilities cover 81% of it,1262.0
+PA,Philadelphia,42101,PJM_EMAC,PE,PE utilities cover 100% of it,366.0
+PA,York,42133,PJM_EMAC,PE,PE utilities cover 9% of it,2351.0
+VA,Accomack,51001,PJM_EMAC,DPL,DPL utilities cover 98% of it,1159.0
+VA,Northampton,51131,PJM_EMAC,DPL,DPL utilities cover 98% of it,529.0
+PA,Allegheny,42003,PJM_PENE,PN,EPA draws this zone on its own,2.0
+PA,Armstrong,42005,PJM_PENE,PN,EPA draws this zone on its own,1720.0
+PA,Bedford,42009,PJM_PENE,PN,EPA draws this zone on its own,2.0
+PA,Blair,42013,PJM_PENE,PN,EPA draws this zone on its own,1361.0
+PA,Bradford,42015,PJM_PENE,PN,EPA draws this zone on its own,3007.0
+PA,Butler,42019,PJM_PENE,PN,EPA draws this zone on its own,2.0
+PA,Cambria,42021,PJM_PENE,PN,EPA draws this zone on its own,1794.0
+PA,Centre,42027,PJM_PENE,PN,EPA draws this zone on its own,11.0
+PA,Clarion,42031,PJM_PENE,PN,EPA draws this zone on its own,1576.0
+PA,Clearfield,42033,PJM_PENE,PN,EPA draws this zone on its own,2983.0
+PA,Crawford,42039,PJM_PENE,PN,EPA draws this zone on its own,4.0
+PA,Elk,42047,PJM_PENE,PN,EPA draws this zone on its own,2151.0
+PA,Erie,42049,PJM_PENE,PN,EPA draws this zone on its own,2079.0
+PA,Fayette,42051,PJM_PENE,PN,EPA draws this zone on its own,8.0
+PA,Forest,42053,PJM_PENE,PN,EPA draws this zone on its own,1113.0
+PA,Huntingdon,42061,PJM_PENE,PN,EPA draws this zone on its own,2301.0
+PA,Indiana,42063,PJM_PENE,PN,EPA draws this zone on its own,2162.0
+PA,Jefferson,42065,PJM_PENE,PN,EPA draws this zone on its own,1703.0
+PA,Lycoming,42081,PJM_PENE,PN,EPA draws this zone on its own,6.0
+PA,McKean,42083,PJM_PENE,PN,EPA draws this zone on its own,2.0
+PA,Mifflin,42087,PJM_PENE,PN,EPA draws this zone on its own,1072.0
+PA,Somerset,42111,PJM_PENE,PN,EPA draws this zone on its own,2797.0
+PA,Sullivan,42113,PJM_PENE,PN,EPA draws this zone on its own,1171.0
+PA,Susquehanna,42115,PJM_PENE,PN,EPA draws this zone on its own,2156.0
+PA,Tioga,42117,PJM_PENE,PN,EPA draws this zone on its own,2939.0
+PA,Venango,42121,PJM_PENE,PN,EPA draws this zone on its own,1767.0
+PA,Warren,42123,PJM_PENE,PN,EPA draws this zone on its own,2328.0
+PA,Westmoreland,42129,PJM_PENE,PN,EPA draws this zone on its own,2675.0
+PA,Wyoming,42131,PJM_PENE,PN,EPA draws this zone on its own,1046.0
+DC,District of Columbia,11001,PJM_SMAC,PEP,PEP utilities cover 100% of it,161.0
+MD,Anne Arundel,24003,PJM_SMAC,BC,BC utilities cover 100% of it,1079.0
+MD,Baltimore,24510,PJM_SMAC,BC,BC utilities cover 100% of it,210.0
+MD,Baltimore,24005,PJM_SMAC,BC,BC utilities cover 100% of it,1573.0
+MD,Calvert,24009,PJM_SMAC,PEP,PEP utilities cover 80% of it; BC covers 19%,569.0
+MD,Carroll,24013,PJM_SMAC,BC,BC utilities cover 71% of it,1169.0
+MD,Charles,24017,PJM_SMAC,PEP,PEP utilities cover 100% of it,1195.0
+MD,Frederick,24021,PJM_SMAC,BC,no listed utility covers it; most of its neighbours are BC,5.0
+MD,Harford,24025,PJM_SMAC,BC,BC utilities cover 100% of it,2.0
+MD,Howard,24027,PJM_SMAC,BC,BC utilities cover 87% of it,656.0
+MD,Montgomery,24031,PJM_SMAC,PEP,PEP utilities cover 61% of it; BC covers 6%,1309.0
+MD,Prince George's,24033,PJM_SMAC,PEP,PEP utilities cover 78% of it; BC covers 24%,1264.0
+MD,St. Mary's,24037,PJM_SMAC,PEP,PEP utilities cover 100% of it,950.0
+PA,Adams,42001,PJM_WMAC,ME,ME utilities cover 85% of it,1348.0
+PA,Berks,42011,PJM_WMAC,ME,ME utilities cover 91% of it; PL covers 9%,2240.0
+PA,Carbon,42025,PJM_WMAC,PL,PL utilities cover 100% of it,1004.0
+PA,Centre,42027,PJM_WMAC,PL,PL utilities cover 11% of it,3.0
+PA,Clinton,42035,PJM_WMAC,PL,PL utilities cover 63% of it,2321.0
+PA,Columbia,42037,PJM_WMAC,PL,PL utilities cover 100% of it,1272.0
+PA,Cumberland,42041,PJM_WMAC,PL,PL utilities cover 51% of it; ME covers 24%,1422.0
+PA,Dauphin,42043,PJM_WMAC,PL,PL utilities cover 86% of it; ME covers 14%,1444.0
+PA,Franklin,42055,PJM_WMAC,PL,no listed utility covers it; most of its neighbours are PL,3.0
+PA,Juniata,42067,PJM_WMAC,PL,PL utilities cover 64% of it,1017.0
+PA,Lackawanna,42069,PJM_WMAC,PL,PL utilities cover 100% of it,1206.0
+PA,Lancaster,42071,PJM_WMAC,ME,ME utilities cover 80% of it; PL covers 16%,2.0
+PA,Lebanon,42075,PJM_WMAC,ME,ME utilities cover 92% of it; PL covers 8%,940.0
+PA,Lehigh,42077,PJM_WMAC,PL,PL utilities cover 80% of it; ME covers 20%,901.0
+PA,Luzerne,42079,PJM_WMAC,PL,PL utilities cover 100% of it,2344.0
+PA,Lycoming,42081,PJM_WMAC,PL,PL utilities cover 46% of it,3222.0
+PA,Mifflin,42087,PJM_WMAC,PL,PL utilities cover 72% of it,2.0
+PA,Monroe,42089,PJM_WMAC,PL,PL utilities cover 74% of it; ME covers 26%,1596.0
+PA,Montour,42093,PJM_WMAC,PL,PL utilities cover 100% of it,343.0
+PA,Northampton,42095,PJM_WMAC,ME,ME utilities cover 70% of it; PL covers 30%,979.0
+PA,Northumberland,42097,PJM_WMAC,PL,PL utilities cover 100% of it,1233.0
+PA,Perry,42099,PJM_WMAC,PL,PL utilities cover 83% of it,1439.0
+PA,Pike,42103,PJM_WMAC,PL,PL utilities cover 58% of it; ME covers 42%,1467.0
+PA,Schuylkill,42107,PJM_WMAC,PL,PL utilities cover 100% of it,2026.0
+PA,Snyder,42109,PJM_WMAC,PL,PL utilities cover 100% of it,858.0
+PA,Sullivan,42113,PJM_WMAC,PL,PL utilities cover 82% of it,1.0
+PA,Union,42119,PJM_WMAC,PL,PL utilities cover 100% of it,820.0
+PA,Wayne,42127,PJM_WMAC,PL,PL utilities cover 74% of it,1944.0
+PA,Wyoming,42131,PJM_WMAC,PL,PL utilities cover 88% of it,2.0
+PA,York,42133,PJM_WMAC,ME,ME utilities cover 64% of it; PL covers 36%,4.0
+IN,Adams,18001,PJM_West,AEP,AEP utilities cover 100% of it,881.0
+IN,Allen,18003,PJM_West,AEP,AEP utilities cover 100% of it,1709.0
+IN,Blackford,18009,PJM_West,AEP,AEP utilities cover 100% of it,429.0
+IN,Dearborn,18029,PJM_West,DEOK,no listed utility covers it; most of its neighbours are DEOK,793.0
+IN,Delaware,18035,PJM_West,AEP,AEP utilities cover 94% of it,1025.0
+IN,Grant,18053,PJM_West,AEP,AEP utilities cover 84% of it,1074.0
+IN,Huntington,18069,PJM_West,AEP,AEP utilities cover 34% of it,1003.0
+IN,Jay,18075,PJM_West,AEP,AEP utilities cover 100% of it,994.0
+IN,LaGrange,18087,PJM_West,AEP,no listed utility covers it; most of its neighbours are AEP,1002.0
+IN,Madison,18095,PJM_West,AEP,AEP utilities cover 39% of it,1173.0
+IN,Noble,18113,PJM_West,AEP,AEP utilities cover 82% of it,1081.0
+IN,Ohio,18115,PJM_West,DEOK,no listed utility covers it; most of its neighbours are DEOK,2.0
+IN,Randolph,18135,PJM_West,AEP,AEP utilities cover 94% of it,1174.0
+IN,St. Joseph,18141,PJM_West,AEP,AEP utilities cover 76% of it,1194.0
+IN,Steuben,18151,PJM_West,AEP,no listed utility covers it; most of its neighbours are AEP,835.0
+IN,Union,18161,PJM_West,AEP,no listed utility covers it; most of its neighbours are AEP,427.0
+IN,Wayne,18177,PJM_West,AEP,no listed utility covers it; most of its neighbours are AEP,1048.0
+IN,Wells,18179,PJM_West,AEP,AEP utilities cover 100% of it,959.0
+IN,Whitley,18183,PJM_West,AEP,AEP utilities cover 86% of it,876.0
+KY,Allen,21003,PJM_West,EKPC,EKPC utilities cover 63% of it,4.0
+KY,Barren,21009,PJM_West,EKPC,EKPC utilities cover 87% of it,1289.0
+KY,Bell,21013,PJM_West,EKPC,EKPC utilities cover 11% of it,940.0
+KY,Boone,21015,PJM_West,EKPC,EKPC utilities cover 64% of it; DEOK covers 36%,665.0
+KY,Boyd,21019,PJM_West,AEP,AEP utilities cover 100% of it,420.0
+KY,Bracken,21023,PJM_West,EKPC,EKPC utilities cover 74% of it; DEOK covers 7%,1.0
+KY,Breathitt,21025,PJM_West,AEP,AEP utilities cover 67% of it; EKPC covers 33%,1273.0
+KY,Bullitt,21029,PJM_West,EKPC,EKPC utilities cover 32% of it,2.0
+KY,Campbell,21037,PJM_West,DEOK,DEOK utilities cover 49% of it; EKPC covers 44%,415.0
+KY,Carter,21043,PJM_West,AEP,AEP utilities cover 67% of it; EKPC covers 33%,4.0
+KY,Clark,21049,PJM_West,EKPC,EKPC utilities cover 73% of it,655.0
+KY,Clay,21051,PJM_West,EKPC,EKPC utilities cover 92% of it,1224.0
+KY,Clinton,21053,PJM_West,EKPC,EKPC utilities cover 95% of it,530.0
+KY,Elliott,21063,PJM_West,EKPC,EKPC utilities cover 60% of it; AEP covers 40%,3.0
+KY,Estill,21065,PJM_West,EKPC,EKPC utilities cover 100% of it,1.0
+KY,Fayette,21067,PJM_West,EKPC,EKPC utilities cover 46% of it,2.0
+KY,Fleming,21069,PJM_West,EKPC,EKPC utilities cover 99% of it,4.0
+KY,Floyd,21071,PJM_West,AEP,AEP utilities cover 59% of it; EKPC covers 41%,1022.0
+KY,Grayson,21085,PJM_West,EKPC,EKPC utilities cover 74% of it,3.0
+KY,Greenup,21089,PJM_West,EKPC,EKPC utilities cover 68% of it; AEP covers 32%,919.0
+KY,Hardin,21093,PJM_West,EKPC,EKPC utilities cover 78% of it,1624.0
+KY,Harlan,21095,PJM_West,EKPC,EKPC utilities cover 24% of it,1209.0
+KY,Jackson,21109,PJM_West,EKPC,EKPC utilities cover 100% of it,4.0
+KY,Johnson,21115,PJM_West,EKPC,EKPC utilities cover 71% of it; AEP covers 29%,681.0
+KY,Kenton,21117,PJM_West,DEOK,DEOK utilities cover 62% of it; EKPC covers 38%,424.0
+KY,Knott,21119,PJM_West,AEP,AEP utilities cover 84% of it; EKPC covers 16%,914.0
+KY,Knox,21121,PJM_West,EKPC,EKPC utilities cover 83% of it,995.0
+KY,Laurel,21125,PJM_West,EKPC,EKPC utilities cover 90% of it,1146.0
+KY,Lawrence,21127,PJM_West,AEP,AEP utilities cover 75% of it; EKPC covers 25%,1086.0
+KY,Lee,21129,PJM_West,EKPC,EKPC utilities cover 100% of it,1.0
+KY,Leslie,21131,PJM_West,AEP,AEP utilities cover 75% of it; EKPC covers 25%,1044.0
+KY,Letcher,21133,PJM_West,AEP,AEP utilities cover 77% of it; EKPC covers 23%,877.0
+KY,Lewis,21135,PJM_West,EKPC,EKPC utilities cover 94% of it; AEP covers 21%,1275.0
+KY,Madison,21151,PJM_West,EKPC,EKPC utilities cover 89% of it,1.0
+KY,Magoffin,21153,PJM_West,EKPC,EKPC utilities cover 80% of it; AEP covers 20%,800.0
+KY,Martin,21159,PJM_West,AEP,AEP utilities cover 91% of it; EKPC covers 9%,597.0
+KY,Mason,21161,PJM_West,EKPC,EKPC utilities cover 66% of it,637.0
+KY,McCreary,21147,PJM_West,EKPC,EKPC utilities cover 96% of it,1114.0
+KY,Metcalfe,21169,PJM_West,EKPC,EKPC utilities cover 99% of it,1.0
+KY,Morgan,21175,PJM_West,EKPC,EKPC utilities cover 95% of it,995.0
+KY,Nelson,21179,PJM_West,EKPC,EKPC utilities cover 98% of it,2.0
+KY,Oldham,21185,PJM_West,EKPC,no listed utility covers it; most of its neighbours are EKPC,505.0
+KY,Owsley,21189,PJM_West,AEP,AEP utilities cover 61% of it; EKPC covers 39%,6.0
+KY,Pendleton,21191,PJM_West,EKPC,EKPC utilities cover 89% of it,728.0
+KY,Perry,21193,PJM_West,AEP,AEP utilities cover 100% of it,893.0
+KY,Pike,21195,PJM_West,AEP,AEP utilities cover 100% of it,2041.0
+KY,Pulaski,21199,PJM_West,EKPC,EKPC utilities cover 97% of it,1750.0
+KY,Rockcastle,21203,PJM_West,EKPC,EKPC utilities cover 100% of it,4.0
+KY,Rowan,21205,PJM_West,EKPC,EKPC utilities cover 99% of it,3.0
+KY,Russell,21207,PJM_West,EKPC,EKPC utilities cover 100% of it,4.0
+KY,Shelby,21211,PJM_West,EKPC,EKPC utilities cover 8% of it,3.0
+KY,Wayne,21231,PJM_West,EKPC,EKPC utilities cover 100% of it,1253.0
+KY,Whitley,21235,PJM_West,EKPC,EKPC utilities cover 75% of it,1154.0
+KY,Wolfe,21237,PJM_West,EKPC,EKPC utilities cover 100% of it,5.0
+MI,Berrien,26021,PJM_West,AEP,no listed utility covers it; most of its neighbours are AEP,1501.0
+MI,Cass,26027,PJM_West,AEP,no listed utility covers it; most of its neighbours are AEP,1316.0
+MI,St. Joseph,26149,PJM_West,AEP,no listed utility covers it; most of its neighbours are AEP,1349.0
+OH,Adams,39001,PJM_West,AEP,AEP utilities cover 100% of it,1515.0
+OH,Allen,39003,PJM_West,AEP,AEP utilities cover 97% of it,1054.0
+OH,Athens,39009,PJM_West,AEP,AEP utilities cover 100% of it,1315.0
+OH,Auglaize,39011,PJM_West,DAY,DAY utilities cover 52% of it; AEP covers 35%,1041.0
+OH,Belmont,39013,PJM_West,AEP,AEP utilities cover 100% of it,1.0
+OH,Brown,39015,PJM_West,DEOK,DEOK utilities cover 79% of it; AEP covers 20%,1277.0
+OH,Butler,39017,PJM_West,DEOK,DEOK utilities cover 85% of it,1218.0
+OH,Clark,39023,PJM_West,DAY,DAY utilities cover 18% of it,1.0
+OH,Clermont,39025,PJM_West,DEOK,DEOK utilities cover 100% of it,1191.0
+OH,Clinton,39027,PJM_West,DAY,DAY utilities cover 94% of it; DEOK covers 9%,1068.0
+OH,Coshocton,39031,PJM_West,AEP,AEP utilities cover 100% of it,1469.0
+OH,Darke,39037,PJM_West,DAY,DAY utilities cover 78% of it; AEP covers 9%,1554.0
+OH,Delaware,39041,PJM_West,AEP,AEP utilities cover 74% of it,1183.0
+OH,Fairfield,39045,PJM_West,AEP,AEP utilities cover 54% of it,1317.0
+OH,Franklin,39049,PJM_West,AEP,AEP utilities cover 95% of it,1407.0
+OH,Gallia,39053,PJM_West,AEP,AEP utilities cover 100% of it,1221.0
+OH,Greene,39057,PJM_West,DAY,DAY utilities cover 94% of it,1076.0
+OH,Guernsey,39059,PJM_West,AEP,AEP utilities cover 100% of it,1368.0
+OH,Hamilton,39061,PJM_West,DEOK,DEOK utilities cover 100% of it,1069.0
+OH,Hancock,39063,PJM_West,AEP,AEP utilities cover 99% of it,1381.0
+OH,Hardin,39065,PJM_West,AEP,AEP utilities cover 78% of it,1219.0
+OH,Harrison,39067,PJM_West,AEP,AEP utilities cover 100% of it,1062.0
+OH,Highland,39071,PJM_West,AEP,AEP utilities cover 92% of it; DAY covers 13%,1445.0
+OH,Hocking,39073,PJM_West,AEP,AEP utilities cover 69% of it,1097.0
+OH,Jackson,39079,PJM_West,AEP,AEP utilities cover 100% of it,1092.0
+OH,Jefferson,39081,PJM_West,AEP,AEP utilities cover 100% of it,1.0
+OH,Knox,39083,PJM_West,AEP,AEP utilities cover 93% of it,1371.0
+OH,Lawrence,39087,PJM_West,AEP,AEP utilities cover 100% of it,1186.0
+OH,Licking,39089,PJM_West,AEP,AEP utilities cover 100% of it,1782.0
+OH,Logan,39091,PJM_West,DAY,DAY utilities cover 88% of it,1208.0
+OH,Meigs,39105,PJM_West,AEP,AEP utilities cover 100% of it,1122.0
+OH,Mercer,39107,PJM_West,DAY,DAY utilities cover 75% of it,1226.0
+OH,Miami,39109,PJM_West,DAY,DAY utilities cover 100% of it,1061.0
+OH,Monroe,39111,PJM_West,AEP,AEP utilities cover 100% of it,1185.0
+OH,Montgomery,39113,PJM_West,DAY,DAY utilities cover 100% of it,1202.0
+OH,Morgan,39115,PJM_West,AEP,AEP utilities cover 100% of it,1099.0
+OH,Muskingum,39119,PJM_West,AEP,AEP utilities cover 100% of it,1742.0
+OH,Noble,39121,PJM_West,AEP,AEP utilities cover 100% of it,1048.0
+OH,Paulding,39125,PJM_West,AEP,AEP utilities cover 100% of it,1084.0
+OH,Perry,39127,PJM_West,AEP,AEP utilities cover 100% of it,1061.0
+OH,Pickaway,39129,PJM_West,AEP,AEP utilities cover 37% of it; DAY covers 8%,1312.0
+OH,Pike,39131,PJM_West,AEP,AEP utilities cover 100% of it,1151.0
+OH,Preble,39135,PJM_West,DAY,DAY utilities cover 94% of it,1104.0
+OH,Putnam,39137,PJM_West,AEP,AEP utilities cover 78% of it,1254.0
+OH,Richland,39139,PJM_West,AEP,AEP utilities cover 39% of it,1295.0
+OH,Ross,39141,PJM_West,AEP,AEP utilities cover 95% of it; DAY covers 5%,1796.0
+OH,Scioto,39145,PJM_West,AEP,AEP utilities cover 100% of it,1593.0
+OH,Shelby,39149,PJM_West,DAY,DAY utilities cover 100% of it,1064.0
+OH,Tuscarawas,39157,PJM_West,AEP,AEP utilities cover 98% of it,1479.0
+OH,Van Wert,39161,PJM_West,AEP,AEP utilities cover 98% of it,1063.0
+OH,Vinton,39163,PJM_West,AEP,AEP utilities cover 100% of it,1076.0
+OH,Warren,39165,PJM_West,DEOK,DEOK utilities cover 76% of it; DAY covers 36%,1055.0
+OH,Washington,39167,PJM_West,AEP,AEP utilities cover 100% of it,1657.0
+OH,Wyandot,39175,PJM_West,AEP,AEP utilities cover 97% of it,1054.0
+TN,Carter,47019,PJM_West,AEP,no listed utility covers it; most of its neighbours are AEP,1.0
+TN,Johnson,47091,PJM_West,AEP,no listed utility covers it; most of its neighbours are AEP,781.0
+TN,Sullivan,47163,PJM_West,AEP,AEP utilities cover 5% of it,1.0
+VA,Amherst,51009,PJM_West,AEP,AEP utilities cover 100% of it,4.0
+VA,Appomattox,51011,PJM_West,AEP,AEP utilities cover 65% of it,4.0
+VA,Bedford,51019,PJM_West,AEP,AEP utilities cover 92% of it,2004.0
+VA,Bland,51021,PJM_West,AEP,AEP utilities cover 100% of it,928.0
+VA,Botetourt,51023,PJM_West,AEP,AEP utilities cover 46% of it,1416.0
+VA,Bristol,51520,PJM_West,AEP,no listed utility covers it; most of its neighbours are AEP,2.0
+VA,Buchanan,51027,PJM_West,AEP,AEP utilities cover 100% of it,1305.0
+VA,Campbell,51031,PJM_West,AEP,AEP utilities cover 41% of it,1303.0
+VA,Carroll,51035,PJM_West,AEP,AEP utilities cover 100% of it,1237.0
+VA,Craig,51045,PJM_West,AEP,AEP utilities cover 50% of it,849.0
+VA,Dickenson,51051,PJM_West,AEP,AEP utilities cover 100% of it,864.0
+VA,Floyd,51063,PJM_West,AEP,AEP utilities cover 100% of it,988.0
+VA,Franklin,51620,PJM_West,AEP,no listed utility covers it; nearest settled county is AEP,20.0
+VA,Franklin,51067,PJM_West,AEP,AEP utilities cover 100% of it,1841.0
+VA,Galax,51640,PJM_West,AEP,AEP utilities cover 100% of it,20.0
+VA,Giles,51071,PJM_West,AEP,AEP utilities cover 93% of it,937.0
+VA,Grayson,51077,PJM_West,AEP,AEP utilities cover 100% of it,1155.0
+VA,Halifax,51083,PJM_West,AEP,no listed utility covers it; most of its neighbours are AEP,1.0
+VA,Henry,51089,PJM_West,AEP,AEP utilities cover 100% of it,998.0
+VA,Lee,51105,PJM_West,EKPC,no listed utility covers it; most of its neighbours are EKPC,1.0
+VA,Lynchburg,51680,PJM_West,AEP,AEP utilities cover 100% of it,127.0
+VA,Martinsville,51690,PJM_West,AEP,no listed utility covers it; most of its neighbours are AEP,28.0
+VA,Montgomery,51121,PJM_West,AEP,AEP utilities cover 100% of it,1007.0
+VA,Norton,51720,PJM_West,AEP,no listed utility covers it; most of its neighbours are AEP,2.0
+VA,Patrick,51141,PJM_West,AEP,AEP utilities cover 100% of it,1257.0
+VA,Pittsylvania,51143,PJM_West,AEP,AEP utilities cover 23% of it,7.0
+VA,Pulaski,51155,PJM_West,AEP,AEP utilities cover 100% of it,858.0
+VA,Radford,51750,PJM_West,AEP,AEP utilities cover 15% of it,26.0
+VA,Roanoke,51770,PJM_West,AEP,AEP utilities cover 100% of it,109.0
+VA,Roanoke,51161,PJM_West,AEP,AEP utilities cover 100% of it,651.0
+VA,Rockbridge,51163,PJM_West,AEP,AEP utilities cover 26% of it,3.0
+VA,Russell,51167,PJM_West,AEP,AEP utilities cover 100% of it,1239.0
+VA,Salem,51775,PJM_West,AEP,AEP utilities cover 100% of it,37.0
+VA,Scott,51169,PJM_West,AEP,AEP utilities cover 14% of it,1.0
+VA,Smyth,51173,PJM_West,AEP,AEP utilities cover 100% of it,1174.0
+VA,Southampton,51175,PJM_West,AEP,no listed utility covers it; nearest settled county is AEP,2.0
+VA,Tazewell,51185,PJM_West,AEP,AEP utilities cover 100% of it,1344.0
+VA,Washington,51191,PJM_West,AEP,AEP utilities cover 84% of it,1462.0
+VA,Wise,51195,PJM_West,AEP,AEP utilities cover 35% of it,1044.0
+VA,Wythe,51197,PJM_West,AEP,AEP utilities cover 100% of it,1206.0
+WV,Boone,54005,PJM_West,AEP,AEP utilities cover 100% of it,1309.0
+WV,Braxton,54007,PJM_West,AEP,no listed utility covers it; most of its neighbours are AEP,3.0
+WV,Cabell,54011,PJM_West,AEP,AEP utilities cover 100% of it,746.0
+WV,Calhoun,54013,PJM_West,AEP,no listed utility covers it; most of its neighbours are AEP,4.0
+WV,Clay,54015,PJM_West,AEP,AEP utilities cover 56% of it,889.0
+WV,Fayette,54019,PJM_West,AEP,AEP utilities cover 100% of it,1728.0
+WV,Greenbrier,54025,PJM_West,AEP,AEP utilities cover 39% of it,4.0
+WV,Jackson,54035,PJM_West,AEP,AEP utilities cover 71% of it,1220.0
+WV,Kanawha,54039,PJM_West,AEP,AEP utilities cover 100% of it,2367.0
+WV,Lincoln,54043,PJM_West,AEP,AEP utilities cover 100% of it,1136.0
+WV,Logan,54045,PJM_West,AEP,AEP utilities cover 100% of it,1177.0
+WV,Marshall,54051,PJM_West,AEP,AEP utilities cover 100% of it,808.0
+WV,Mason,54053,PJM_West,AEP,AEP utilities cover 100% of it,1152.0
+WV,McDowell,54047,PJM_West,AEP,AEP utilities cover 100% of it,1384.0
+WV,Mercer,54055,PJM_West,AEP,AEP utilities cover 100% of it,1089.0
+WV,Mingo,54059,PJM_West,AEP,AEP utilities cover 100% of it,1095.0
+WV,Monroe,54063,PJM_West,AEP,AEP utilities cover 34% of it,1225.0
+WV,Nicholas,54067,PJM_West,AEP,AEP utilities cover 36% of it,1691.0
+WV,Ohio,54069,PJM_West,AEP,AEP utilities cover 100% of it,282.0
+WV,Pleasants,54073,PJM_West,AEP,AEP utilities cover 6% of it,2.0
+WV,Putnam,54079,PJM_West,AEP,AEP utilities cover 100% of it,904.0
+WV,Raleigh,54081,PJM_West,AEP,AEP utilities cover 100% of it,1576.0
+WV,Roane,54087,PJM_West,AEP,AEP utilities cover 39% of it,1249.0
+WV,Summers,54089,PJM_West,AEP,AEP utilities cover 68% of it,951.0
+WV,Wayne,54099,PJM_West,AEP,AEP utilities cover 100% of it,1328.0
+WV,Webster,54101,PJM_West,AEP,no listed utility covers it; most of its neighbours are AEP,2.0
+WV,Wirt,54105,PJM_West,AEP,no listed utility covers it; most of its neighbours are AEP,3.0
+WV,Wood,54107,PJM_West,AEP,no listed utility covers it; most of its neighbours are AEP,973.0
+WV,Wyoming,54109,PJM_West,AEP,AEP utilities cover 100% of it,1302.0

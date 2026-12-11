@@ -62,28 +62,6 @@ pipeline.
   represent realized generation outages.
 - Statistical associations do not establish causation.
 
-## Repository Structure
-
-```text
-grid-stress/
-|- data/
-|  |-- raw/
-|  |-- interim/
-|  |-- processed/
-|-- docs/
-|-- notebooks/
-|-- reports/
-|   |__ figures/
-|-- src/
-|   |-- cleaning/
-|   |-- ingestion/
-|   |-- utils/
-|-- .env.example
-|-- .gitignore
-|-- main.py
-|-- README.md
-|__ requirements.txt
-```
 ## Datasets
 This section provides a detailed description of the
 datasets used in this study, including their sources,
@@ -259,6 +237,28 @@ of high-stress days, statistical analysis of data center
 growth and grid stress, and the development of predictive 
 models for identifying future high-stress conditions. 
 
+## Repository Structure
+
+```text
+grid-stress/
+|- data/
+|  |-- raw/
+|  |-- interim/
+|  |-- processed/
+|-- docs/
+|-- notebooks/
+|-- reports/
+|   |__ figures/
+|-- src/
+|   |-- cleaning/
+|   |-- ingestion/
+|   |-- utils/
+|-- .env.example
+|-- .gitignore
+|-- main.py
+|-- README.md
+|__ requirements.txt
+```
 ### Directory Responsibilities
 
 - 'data/raw/' - Original, unmodified source data.
@@ -387,7 +387,193 @@ data audits to pass before proceeding.
 Running 'python main.py' without arguments displays
 the available commands.
 
+## Data Integration Pipeline
 
+The data integration pipeline combines historical PJM electricity load, congestion prices, regional generation outage forecasts, weather observations, and data center capacity information.
+
+The pipeline consists of four Jupyter notebooks and generates daily and hourly analysis-ready datasets covering January 2020 through December 2024.
+
+The integration pipeline is separate from the PJM ingestion pipeline implemented in `main.py`.
+
+### 1. Prerequisites
+
+Before running the integration notebooks:
+
+- Complete the environment setup described in the Getting Started section.
+- Install the dependencies listed in `requirements.txt`.
+- Complete the PJM data ingestion and combination stages, or obtain the corresponding historical datasets from the team's shared University of Michigan Google Drive folder.
+- Obtain the required weather and data center datasets.
+- Ensure sufficient local storage for intermediate and processed datasets.
+
+If the required PJM datasets are already available, there is no need to download them again or obtain a new PJM API key solely to execute the integration notebooks.
+
+### 2. Required Input Data
+
+The integration pipeline requires the following source datasets:
+
+| Data Source | Required Input | Location |
+|---|---|---|
+| PJM | Combined hourly metered load, real-time hourly LMP, and generation outage forecast datasets | PJM data storage location |
+| Weather | `weather_daily.csv` | `data/raw/weather/` |
+| Weather | `stations.csv` | `data/raw/weather/` |
+| Weather | `coverage_by_station_year.csv` | `data/raw/weather/` |
+| Data Centers | `cleanview-sample-virginia-data-centers.csv` | `data/raw/datacenter/` |
+
+The PJM input datasets should correspond to the historical files generated or obtained through the existing PJM ingestion pipeline. Ensure that the PJM input filenames and directory configuration in `PJM_Data_Merging.ipynb` match the available files.
+
+Raw, intermediate, and processed datasets are excluded from version control and are stored locally or externally.
+
+The required source datasets are available through the team's shared data storage, subject to access permissions.
+
+### 3. Data Integration Directory Structure
+
+```text
+grid-stress/
+├── data/
+│   ├── raw/
+│   │   ├── pjm/
+│   │   ├── weather/
+│   │   └── datacenter/
+│   ├── interim/
+│   └── processed/
+├── notebooks/
+│   ├── PJM_Data_Merging.ipynb
+│   ├── PJM_Weather_Merging.ipynb
+│   ├── PJM_Weather_Hourly_Merging.ipynb
+│   └── PJM_DataCenter_Merging.ipynb
+├── reports/
+│   └── data_integration/
+├── main.py
+├── README.md
+└── requirements.txt
+```
+
+The `data/raw/pjm/` directory represents the default local PJM input location for the integration notebooks. If the historical PJM datasets are stored externally, configure the notebook input path accordingly.
+
+Intermediate datasets are stored in `data/interim/`, final analytical datasets are stored in `data/processed/`, and merge quality reports are stored in `reports/data_integration/`.
+
+The notebooks resolve data paths relative to the project root and automatically create the required output directories.
+
+### 4. Running the Integration Notebooks
+
+Activate the project virtual environment and launch Jupyter Notebook from the repository root:
+
+```bash
+python -m notebook
+```
+
+Navigate to the `notebooks/` directory and execute the following notebooks in order.
+
+For each notebook, restart the kernel and run all cells from top to bottom. Ensure that all validation checks pass before proceeding to the next notebook.
+
+#### Step 1: PJM Data Integration
+
+**Notebook:** `notebooks/PJM_Data_Merging.ipynb`
+
+Integrates hourly electricity demand, congestion prices, and regional generation outage forecasts. The notebook standardizes geographical identifiers and timestamps, aggregates electricity demand to PJM zones, and constructs daily and hourly panels.
+
+Primary outputs:
+
+- `data/interim/pjm_zone_daily_2020_2024.csv`
+- `data/interim/pjm_zone_hourly_2020_2024.csv.gz`
+
+The notebook also generates merge quality reports and documents conflicting congestion records.
+
+#### Step 2: Daily Weather Integration
+
+**Notebook:** `notebooks/PJM_Weather_Merging.ipynb`
+
+Integrates daily weather observations with the daily PJM dataset using zone and Eastern calendar date as merge keys.
+
+Weather station metadata is used to identify primary stations for each PJM zone. Additional weather features include estimated mean temperature, heating degree days, cooling degree days, and daily temperature range.
+
+Primary output:
+
+- `data/interim/pjm_weather_daily_2020_2024.csv`
+
+#### Step 3: Hourly Weather Integration
+
+**Notebook:** `notebooks/PJM_Weather_Hourly_Merging.ipynb`
+
+Integrates daily weather observations with the hourly PJM dataset. Daily weather features are assigned to the corresponding hourly observations within each zone and calendar date.
+
+Weather features are checked for consistency with the daily integrated dataset.
+
+Primary output:
+
+- `data/interim/pjm_weather_hourly_2020_2024.csv`
+
+#### Step 4: Data Center Integration
+
+**Notebook:** `notebooks/PJM_DataCenter_Merging.ipynb`
+
+Cleans facility-level data center records, maps eligible facilities to PJM zones using utility information, and reconstructs historical annual data center capacity based on reported operating years and facility capacities.
+
+Annual capacity features are integrated into both the daily and hourly PJM-weather datasets using zone and year as merge keys.
+
+Primary outputs:
+
+- `data/processed/pjm_weather_datacenter_daily_2020_2024.csv`
+- `data/processed/pjm_weather_datacenter_hourly_2020_2024.csv`
+
+Intermediate annual capacity tables and quality-control reports document the geographical mapping, missing capacity information, and excluded facilities.
+
+### 5. Final Analytical Datasets
+
+The following datasets should be used for subsequent exploratory analysis, statistical analysis, and predictive modeling.
+
+| Dataset | Granularity | Expected Rows |
+|---|---|---:|
+| `pjm_weather_datacenter_daily_2020_2024.csv` | Zone × Day | 40,194 |
+| `pjm_weather_datacenter_hourly_2020_2024.csv` | Zone × Hour | 964,656 |
+
+Both datasets are located in `data/processed/` and contain the integrated PJM electricity, weather, and data center capacity variables.
+
+The daily dataset is recommended for explanatory analysis and day-ahead prediction. The hourly dataset supports detailed grid stress measurement, peak demand analysis, and intraday pattern exploration.
+
+The intermediate datasets do not need to be merged again.
+
+### 6. Key Variables for Analysis
+
+| Category | Key Variables |
+|---|---|
+| Geographical and temporal identifiers | `zone`, `date_ept`, `year`, `timestamp_utc` (hourly only) |
+| Electricity demand | `mean_load_mw`, `peak_load_mw`, `load_mwh`, `load_mw` |
+| Congestion prices | `mean_abs_congestion_price_rt`, `max_abs_congestion_price_rt`, `congestion_price_rt` |
+| Generation outage forecasts | `total_outages_mw_d1`, `forced_outages_mw_d1`, `planned_outages_mw_d1` |
+| Weather | `tmax_f`, `tmin_f`, `tmean_proxy_f`, `hdd65_f`, `cdd65_f`, `precip_in` |
+| Data center capacity | `dc_capacity_mw_prior`, `dc_capacity_mw_eoy`, `dc_new_capacity_mw` |
+| Data center counts | `dc_count_prior`, `dc_count_eoy`, `dc_new_count` |
+| Data quality | `weather_matched`, `dc_data_available`, `dc_missing_capacity_count_prior` |
+
+Beginning-of-year data center capacity (`dc_capacity_mw_prior`) is the recommended primary explanatory variable for examining the relationship between data center growth and grid conditions.
+
+Daily peak electricity demand and absolute congestion prices are candidate indicators of grid stress. Weather variables and regional outage forecasts provide additional explanatory and control variables.
+
+### 7. Data Validation
+
+The integration notebooks include validation checks for:
+
+- Preservation of original PJM and weather observations.
+- Uniqueness of zone-date and zone-hour identifiers.
+- Prevention of unintended row duplication during merging.
+- Consistency of annual data center capacity features across daily and hourly datasets.
+- Missing data and geographical matching coverage.
+- Unmapped and excluded data center facilities.
+
+Quality-control reports are saved in `reports/data_integration/`.
+
+### 8. Integration Limitations
+
+- The current data center dataset covers Virginia rather than the entire PJM region. Missing capacity information for uncovered zones must not be interpreted as zero data center capacity.
+- Utility-to-zone mappings require verification.
+- Historical data center capacity is reconstructed from reported operating years and facility capacities rather than measured electricity consumption.
+- Daily weather and annual data center capacity features are repeated across corresponding hourly observations.
+- Regional outage forecasts represent expected rather than realized generation outages.
+- Observed weather and realized grid conditions must not be used as future predictive features unless they were available before the prediction cutoff.
+- Population and economic indicators are not currently included in the integrated datasets.
+
+Statistical associations identified using the integrated datasets do not, by themselves, establish causation.
 
 # Data Analysis
 

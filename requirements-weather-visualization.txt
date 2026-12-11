@@ -1,0 +1,14 @@
+# Libraries needed to run src/weather/ and src/visualization/, and nothing else.
+# Tested with Python 3.13 and the versions noted. The first six are already in requirements.txt;
+# geopandas and pyarrow are the additions.
+#   pip install -r requirements-weather-visualization.txt
+
+pandas          # 3.0.6
+numpy           # 2.5.4
+requests        # 2.34.2
+matplotlib      # 3.11.2
+scikit-learn    # 1.9.1   stress_model.py rebuilds the next-day forecast
+statsmodels     # 0.15.0  stress_model.py regressions; the temperature curves in figure 08
+geopandas       # 1.2.0   the maps and the population-by-zone table (installs shapely, pyproj and pyogrio)
+pyarrow         # 26.0.0  src/weather/build.py writes the hourly weather table as Parquet
+python-dotenv   # optional: only read if folder locations are set in .env

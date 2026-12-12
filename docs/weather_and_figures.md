@@ -32,8 +32,12 @@ NOAA National Climatic Data Center. The data is U.S. government work in the publ
 From the repo root, in the project's virtual environment:
 
 ```bash
-pip install -r requirements-weather-visualization.txt
+pip install -r requirements.txt
 ```
+
+All weather and visualization dependencies are included
+in the consolidated `requirements.txt`, including
+`geopandas` (maps) and `pyarrow` (the hourly weather tablo). 
 
 This file lists only what `src/weather/` and `src/visualization/` need. Compared with `requirements.txt` it adds
 `geopandas` (maps) and `pyarrow` (the hourly weather table). Tested with Python 3.13.

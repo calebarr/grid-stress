@@ -334,8 +334,48 @@ variables.
 
 - Python 3
 - Git
-- PJM Data Miner 2 API access
+- Access to the shared project datasets on Google Drive
 - Sufficient storage for historical PJM datasets
+- PJM Data Miner 2 API access (only required when
+  downloading original PJM data)
+
+### Dataset Access
+
+The datasets used in this project are available
+through the shared Google Drive folder:
+
+[Download Project Datasets](https://drive.google.com/drive/u/0/folders/1udKzIbHP0UxTMVoeKhfRB7jrDaqzQ3tz)
+
+Access to the shared folder may require permission.
+
+Using the existing datasets allows users to reproduce
+the analysis without downloading the original PJM 
+data through the Data Miner 2 API. 
+
+data/
+|-- raw/
+|   |-- pjm_outages/
+|   |-- pjm_load_all/
+|   |-- pjm_congestion/
+|   |-- pjm/
+|-- interim/
+|   |-- DOM/
+|   |-- pjm_outages_2020_2024.csv
+|   |-- pjm_hourly_load_2020_2024.csv
+|   |-- pjm_congestion_2020_2024.csv
+|-- processed/
+|-- reports/
+|   |-- pjm_load_audit_2020_2024.csv
+|-- weather/
+|   |-- raw/
+|   |-- weather_hourly.parquet
+|   |-- weather_daily.csv
+|   |-- stations.csv
+|   |-- coverage_by_station_year.csv
+
+The processed directory is initially empty and will
+contain the final datasets generated during the 
+data integration process.
 
 ### 1. Clone the Repository
 

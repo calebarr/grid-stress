@@ -176,29 +176,38 @@ and grid stress.
 ### 5. Data Center Data
 
 The Data Center dataset provides information about 
-data center locations, operational dates, and reported 
-capacity used to investigate the relationship between
+data center locations, operational years, and reported 
+IT capacity used to investigate the relationship between
 data center growth and electrical grid stress. 
 
-- **Source:** Cleanview
+- **Source:** Cleanview data center dataset
 - **Coverage:** January 2020 - December 2024
 - **Frequency:** Annual (processed data)
-- **Geographic Coverage:** Virginia
+- **Geographic Coverage:** Virginia, with the main
+  analysis focused on the PJM Dominion (DOM) zone
 - **Key Variables:** Facility count, location,
-  operating years, and reported capacity
+  operating years, and reported IT capacity
 - **Measurement Unit:** Megawatts (MW) for capacity
 - **Format:** CSV
 - **Filename:** `cleanview-sample-virginia-data-centers.csv`
 
 Facility-level records were cleaned and mapped to PJM
 zones using utility information. Historical annual
-data center capacity was reconstructed using reported 
-operating years and facility capacities.
+facility counts, capacity, and data center growth
+were estimated using reported operational years
+and facility capacities.
+
+Annual data center capacity was integrated into 
+the daily and hourly PJM-weather datasets using 
+zone and year.
 
 Data center capacity and facility counts are used
 to evaluate whether data center growth provides 
 additional explanatory and predictive value when
 analyzing electrical grid stress. 
+
+Reported IT capacity represents estimated facility
+capacity rather than actual electricity consumption. 
 
 ### 6. Integrated Hourly Dataset
 

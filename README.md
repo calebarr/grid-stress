@@ -793,3 +793,75 @@ These analyses help us better understand our findings and check the limits of ou
 - Prediction performance is evaluated using one test year (2024).
 - The analysis identifies statistical relationships and does not establish causation.
 
+## Weather and Visualization Pipeline
+
+### Weather Data Acquisition and Processing
+
+The historical weather dataset is available through the
+shared Google Drive folder. The following commands are
+only required when rebuilding the weather dataset.
+
+Run the following commands from the repository root:
+
+```bash
+python src/weather/download.py --start 2018-01-01 --end 2026-11-07
+python src/weather/build.py
+```
+The weather acquisition process does not require an
+API key and takes approximately 30 minutes.
+
+### Visualization Generation
+
+The visualization pipeline requires the following
+datasets:
+
+| Dataset | Local Directory |
+|---|---|---|
+| `pjm_weather_datacenter_daily_2020_2024.csv` | `data/processed/` |
+| `pjm_weather_datacenter_hourly_2020_2024.csv` | `data/processed/` |
+| `cleanview-sample-virginia-data-centers.csv` | `data/raw/datacenter/` |
+| `datacentermap.csv` | `data/raw/datacenter/` |
+
+Alternatively, external dataset locations can be 
+configured through the following environment variables
+in the local `.env` file:
+
+- `GRID_STRESS_PROCESSED_DIR`
+- `GRID_STRESS_DATACENTER_DIR`
+
+Run the following commands from the repository root:
+
+```bash
+python src/visualization/stress_model.py
+python src/visualization/make_figures.py
+```
+The first command reproduces the Grid Stress Index
+and forecasting methodology used in the analysis
+notebook and validates the results against the 
+notebook's reported values.
+
+The second command generates the 22 research figures
+and saves them in `reports/figures/`.
+
+The initial execution also downloads approximately
+5 MB of U.S. Census data into `data/raw/public/`.
+
+### Reproducibility Notes
+
+- Weather and visualization dependencies are included
+  in the consolidated `requirements.txt`.
+- Figure appearance may vary slightly across operating
+  systems due to font availability.
+- High-demand days and high-stress days represent
+  different measurements.
+- The visualization scripts do not replace the
+  statistical analysis notebook.
+
+Additional execution instructions, variable definitions,
+and implementation details are available in 
+[Weather and Figures Documentation](docs/weather_and_figures.md).
+
+ 
+
+
+

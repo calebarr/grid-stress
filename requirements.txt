@@ -1,10 +1,16 @@
-pandas
-requests
-python-dotenv
-numpy
-matplotlib
-scikit-learn
-statsmodels
-notebook
-geopandas
-pyarrow 
+# Grid Stress and Data Center Growth
+# Project dependencies
+
+pandas           # 3.0.6
+requests         # 2.34.2
+python-dotenv    # Environment variable configuration
+numpy            # 2.5.4
+matplotlib       # 3.11.2
+scikit-learn     # 1.9.1 - Statistical and predictive modeling
+statsmodels      # 0.15.0 - Regression analysis
+notebook         # Jupyter Notebook execution
+geopandas        # 1.2.0 - Maps and population-by-zone analysis
+pyarrow          # 26.0.0 - Parquet weather data support
+
+# Weather and visualization code was tested with Python 3.13
+

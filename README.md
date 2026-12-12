@@ -298,23 +298,29 @@ grid-stress/
 ```
 ### Directory Responsibilities
 
-- 'data/raw/' - Original, unmodified source data.
-- 'data/interim/' - Intermediate and combined datasets.
-- 'data/processed/' - Analysis-ready datasets.
-- 'docs/' - Project documentation.
-- 'notebooks/' - Exploratory analysis, statistical
-  analysis, and predictive modeling.
-- 'reports/' - Data audit reports and research results.
-- 'reports/figures/' - Project visualizations.
-- 'src/ingestion/' - PJM API data acquisition modules.
-- 'src/utils/' - Shared utility functions.
+- `data/raw/` - Original, unmodified source data.
+- `data/interim/` - Intermediate and combined datasets.
+- `data/processed/` - Analysis-ready datasets.
+- `docs/` - Project documentation and execution
+  instructions.
+- `notebooks/` - Data integration, exploratory analysis,
+  statistical analysis, and predictive modeling.
+- `reports/` - Data audit reports and research results.
+- `reports/figures/` - Generated research visualizations.
+- `src/cleaning/` - Data cleaning and preprocessing.
+- `src/ingestion/` - PJM API data acquisition modules.
+- `src/utils/` - Shared utility functions.
+- `src/weather/` - Weather data acquisition and
+  processing.
+- `src/visualization/` - Generation of research figures
+  and geographic visualizations. 
 
 ### Configuration and Execution
 
-- 'main.py' - Central entry point for the PJM pipeline.
-- 'requirements.txt' - Python package dependencies.
-- '.env.example' - Environment configuration template.
-- '.gitignore' - Excludes credentials, local settings,
+- `main.py` - Central entry point for the PJM pipeline.
+- `requirements.txt` - Python package dependencies.
+- `.env.example` - Environment configuration template.
+- `.gitignore` - Excludes credentials, local settings,
    and datasets from version control.
 
 Raw, intermediate, and processed datasets are stored

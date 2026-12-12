@@ -461,6 +461,50 @@ python main.py --help
 This displays the available pipeline commands without
 downloading or modifying any datasets.
 
+## Project Execution Order
+
+The following execution order is recommended to
+reproduce the complete project.
+
+1. **Environment Setup**
+   - Clone the repository.
+   - Create and activate a virtual environment.
+   - Install the required dependencies.
+   - Configure the local `env` file.
+
+2. **Data Acquisition**
+   - Obtain the historical PJM datasets.
+   - Obtain the historical weather datasets.
+   - Obtain the data center datasets.
+   - Configure the required dataset locations.
+     
+3. **Data Integration**
+   - Run `PJM_Data_Merging.ipynb`.
+   - Run `PJM_Weather_Merging.ipynb`.
+   - Run `PJM_Weather_Hourly_Merging.ipynb`.
+   - Run `PJM_DataCenter_Merging.ipynb`.
+   - Validate the final daily and hourly datasets.
+
+4. **Data Analysis**
+   - Run `Capstone_Project_Data_Analysis.ipynb`.
+   - Reproduce the results for all three research
+     questions.
+     
+5. **Visualization**
+   - Run `src/visualization/stress_model.py`.
+   - Run `src/visualization/make_figures.py`.
+   - Verify the generated figures in `reports/figures/`.
+  
+6. **Results Validation**
+   - Compare the reproduced analytical results and
+     visualizations against the final capstone report.
+
+Users with access to the existing historical datasets
+may skip the original data acquisition scripts.
+
+Detailed instructions for each stage are provided 
+in the following sections. 
+
 ## Running the Pipeline
 
 Download historical PJM datasets:

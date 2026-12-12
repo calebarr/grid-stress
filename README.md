@@ -270,23 +270,31 @@ models for identifying future high-stress conditions.
 
 ```text
 grid-stress/
-|- data/
-|  |-- raw/
-|  |-- interim/
-|  |-- processed/
+|-- data/
+|   |-- raw/
+|   |-- interim/
+|   |-- processed/
 |-- docs/
+|   |-- weather_and_figures.md
 |-- notebooks/
+|   |-- PJM_Data_Merging.ipynb
+|   |-- PJM_Weather_Merging.ipynb
+|   |-- PJM_Weather_Hourly_Merging.ipynb
+|   |-- PJM_DataCenter_Merging.ipynb
+|   |-- Capstone_Project_Data_Analysis.ipynb
 |-- reports/
-|   |__ figures/
+|   |-- figures/
 |-- src/
 |   |-- cleaning/
 |   |-- ingestion/
 |   |-- utils/
+|   |-- weather/
+|   |-- visualization/
 |-- .env.example
 |-- .gitignore
 |-- main.py
 |-- README.md
-|__ requirements.txt
+|-- requirements.txt
 ```
 ### Directory Responsibilities
 

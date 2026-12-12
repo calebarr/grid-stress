@@ -377,6 +377,24 @@ The processed directory is initially empty and will
 contain the final datasets generated during the 
 data integration process.
 
+#### Data Center Datasets
+
+The data center datasets are stored in a separate
+shared Google Drive folder:
+
+[Download Data Center Datasets](https://drive.google.com/drive/folders/1aWYA5H9fQWLXmKwblYiAUncc3HT6cDj6?usp=sharing)
+
+Access to the shared folder may require permission.
+
+```text
+Data center dataset/
+|-- Raw dataset/
+|   |-- cleanview-sample-virginia-data-centers.csv
+|-- virginia_year_growth.csv
+|-- county_year_growth.csv
+|-- cleanview_facilities.csv
+```
+
 ### 1. Clone the Repository
 
 ``` bash

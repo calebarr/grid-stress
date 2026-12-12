@@ -352,6 +352,7 @@ Using the existing datasets allows users to reproduce
 the analysis without downloading the original PJM 
 data through the Data Miner 2 API. 
 
+```text
 data/
 |-- raw/
 |   |-- pjm_outages/
@@ -372,7 +373,7 @@ data/
 |   |-- weather_daily.csv
 |   |-- stations.csv
 |   |-- coverage_by_station_year.csv
-
+```
 The processed directory is initially empty and will
 contain the final datasets generated during the 
 data integration process.

@@ -435,13 +435,21 @@ as a template.
 ```dotenv
 PJM_API_KEY=your_pjm_api_key_here
 GRID_STRESS_RAW_DIR=/path/to/grid-stress-data/raw/pjm_load
+GRID_STRESS_PROCESSED_DIR=/path/to/processed/datasets
+GRID_STRESS_DATACENTER_DIR=/path/to/datacenter/datasets
 ```
 
-Replace the placeholder values with your own PJM API
-key and preferred data storage location.
+Replace the placeholder values with your own local
+or external dataset storage locations.
 
+A PJM API key is only required when downloading
+original PJM data through the Data Miner 2 API.
 
-Never commit the '.env' file or share API credentials
+Users with access to the existing historical datasets
+do not need to obtain a PJM API key to perform
+data integration, analysis, or visualization.
+
+Never commit the `.env` file or share API credentials
 through GitHub.
 
 ### 5. Verify Installation

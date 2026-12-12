@@ -39,6 +39,8 @@ All weather and visualization dependencies are included
 in the consolidated `requirements.txt`, including
 `geopandas` (maps) and `pyarrow` (the hourly weather tablo). 
 
+The weather and visualization code was tested with Python 3.13.
+
 This file lists only what `src/weather/` and `src/visualization/` need. Compared with `requirements.txt` it adds
 `geopandas` (maps) and `pyarrow` (the hourly weather table). Tested with Python 3.13.
 
